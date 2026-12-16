@@ -181,3 +181,11 @@ def test_sample_log_repeatability_changes_the_ranking():
     ac = automation_candidates(load(ROOT / "data" / "event_log.csv"), top=20)
     assert ac["repeatability"].max() - ac["repeatability"].min() > 0.4
     assert ac["hours_per_month"].idxmax() != ac.index[0]  # most hours is not automatically first
+
+
+def test_savings_estimate_scales_with_hourly_cost():
+    df = tiny_log()
+    cheap = automation_candidates(df, weeks=1, min_runs=1, hourly_cost=10)
+    dear = automation_candidates(df, weeks=1, min_runs=1, hourly_cost=50)
+    assert (dear["est_savings_usd_month"] == (cheap["est_savings_usd_month"] * 5).round(2)).all()
+    assert cheap["est_savings_usd_month"].iloc[0] == pytest.approx(cheap["score"].iloc[0] * 10, abs=0.1)

@@ -18,6 +18,7 @@ import pandas as pd
 REQUIRED = ["case_id", "process", "activity", "resource", "manual", "start", "end"]
 _REF_DAY = np.datetime64("1970-01-05", "D")  # a Monday; positions are minutes since this day
 _TRUE = {"true", "1", "yes", "y", "t"}
+DEFAULT_HOURLY_COST = 40.0  # USD per hour, fully loaded; an assumption, override it
 # pm4py / XES standard attribute names -> our names
 PM4PY_COLUMNS = {"case:concept:name": "case_id", "concept:name": "activity", "org:resource": "resource",
                  "start_timestamp": "start", "time:timestamp": "end"}
@@ -145,11 +146,13 @@ def bottlenecks(df: pd.DataFrame, top: int = 5) -> pd.DataFrame:
 
 
 def automation_candidates(df: pd.DataFrame, weeks: float | None = None, top: int = 8,
-                          min_runs: int = 3) -> pd.DataFrame:
+                          min_runs: int = 3, hourly_cost: float = DEFAULT_HOURLY_COST) -> pd.DataFrame:
     """Rank manual activities by hours/month they consume and how repeatable they are.
 
     score = monthly hours x repeatability, where repeatability = 1 - coefficient of
     variation of duration (steady tasks are easier to automate), floored at 0.1.
+    est_savings_usd_month = score x hourly_cost: repeatability is used as a rough proxy for
+    the share of the time automation can remove. It ignores build and run costs.
     Activities with fewer than ``min_runs`` runs are left out: their variability is unknown.
     """
     manual = df[df["manual"]]
@@ -159,7 +162,9 @@ def automation_candidates(df: pd.DataFrame, weeks: float | None = None, top: int
     g["hours_per_month"] = g["sum"] / 60 / weeks * 4.33
     g["repeatability"] = (1 - g["std"] / g["mean"]).clip(lower=0.1, upper=1)
     g["score"] = g["hours_per_month"] * g["repeatability"]
-    out = g.rename(columns={"count": "runs", "mean": "avg_min"})[["runs", "avg_min", "hours_per_month", "repeatability", "score"]]
+    g["est_savings_usd_month"] = g["score"] * hourly_cost
+    out = g.rename(columns={"count": "runs", "mean": "avg_min"})[
+        ["runs", "avg_min", "hours_per_month", "repeatability", "score", "est_savings_usd_month"]]
     return out.round(2).sort_values("score", ascending=False).head(top)
 
 

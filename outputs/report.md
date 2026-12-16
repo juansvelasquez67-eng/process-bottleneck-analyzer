@@ -5,7 +5,7 @@ Event log: `event_log.csv` · 170 cases · 706 activities · waits and cycle tim
 ## Headline
 
 - Biggest queue: **Senior review** in *Ad-hoc data request* — 35% of all waiting time, 6.8 h average wait, mostly on `senior_1`.
-- First thing to automate: **Clean and merge files** in *Weekly performance report* — 19.0 h/month of steady manual work (repeatability 0.86).
+- First thing to automate: **Clean and merge files** in *Weekly performance report* — 19.0 h/month of steady manual work (repeatability 0.86), worth about **$653/month** at $40/h.
 - Most manual hours: **Query data** in *Ad-hoc data request* — 26.4 h/month, but repeatability is only 0.34: run-to-run time varies a lot, a sign of judgment work. It may suit an assistant better than full automation.
 - Lowest flow efficiency: *Dashboard data load* — only 10% of its cycle time is actual work.
 
@@ -30,16 +30,18 @@ Event log: `event_log.csv` · 170 cases · 706 activities · waits and cycle tim
 
 ## Automation candidates
 
-|                                                             |   runs |   avg_min |   hours_per_month |   repeatability |   score |
-|:------------------------------------------------------------|-------:|----------:|------------------:|----------------:|--------:|
-| ('Weekly performance report', 'Clean and merge files')      |     36 |     87.92 |             18.99 |            0.86 |   16.33 |
-| ('Ad-hoc data request', 'Query data')                       |     72 |     61.18 |             26.43 |            0.34 |    9.11 |
-| ('Ad-hoc data request', 'Build chart')                      |     72 |     30.18 |             13.04 |            0.7  |    9.1  |
-| ('Weekly performance report', 'Export data from platforms') |     36 |     44.86 |              9.69 |            0.9  |    8.68 |
-| ('Weekly performance report', 'QA numbers')                 |     36 |     39    |              8.43 |            0.78 |    6.55 |
-| ('Ad-hoc data request', 'Senior review')                    |     72 |     15.56 |              6.72 |            0.56 |    3.79 |
-| ('Weekly performance report', 'Write commentary')           |     36 |     58.22 |             12.58 |            0.28 |    3.58 |
-| ('Ad-hoc data request', 'Deliver answer')                   |     72 |      9.94 |              4.3  |            0.8  |    3.46 |
+`score` = hours/month × repeatability. `est_savings_usd_month` = score × $40/h (assumed loaded cost; repeatability is a rough proxy for the share of time automation removes; build and run costs not included).
+
+|                                                             |   runs |   avg_min |   hours_per_month |   repeatability |   score |   est_savings_usd_month |
+|:------------------------------------------------------------|-------:|----------:|------------------:|----------------:|--------:|------------------------:|
+| ('Weekly performance report', 'Clean and merge files')      |     36 |     87.92 |             18.99 |            0.86 |   16.33 |                  653.14 |
+| ('Ad-hoc data request', 'Query data')                       |     72 |     61.18 |             26.43 |            0.34 |    9.11 |                  364.34 |
+| ('Ad-hoc data request', 'Build chart')                      |     72 |     30.18 |             13.04 |            0.7  |    9.1  |                  364.07 |
+| ('Weekly performance report', 'Export data from platforms') |     36 |     44.86 |              9.69 |            0.9  |    8.68 |                  347.38 |
+| ('Weekly performance report', 'QA numbers')                 |     36 |     39    |              8.43 |            0.78 |    6.55 |                  261.85 |
+| ('Ad-hoc data request', 'Senior review')                    |     72 |     15.56 |              6.72 |            0.56 |    3.79 |                  151.45 |
+| ('Weekly performance report', 'Write commentary')           |     36 |     58.22 |             12.58 |            0.28 |    3.58 |                  143.11 |
+| ('Ad-hoc data request', 'Deliver answer')                   |     72 |      9.94 |              4.3  |            0.8  |    3.46 |                  138.3  |
 
 ## Load per person (hours/week of logged work)
 
