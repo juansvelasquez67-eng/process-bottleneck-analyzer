@@ -1,0 +1,30 @@
+# Tests plus a reproducibility check: regenerating the synthetic log and the
+# report must not change the committed files (pattern adapted from the
+# "build, then git diff --exit-code" checks common in dbt/data projects).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q
+      - name: Outputs are reproducible
+        run: |
+          python data/generate_log.py
+          python -m analyzer.report > /dev/null
+          git diff --exit-code -- data/event_log.csv outputs/report.md
