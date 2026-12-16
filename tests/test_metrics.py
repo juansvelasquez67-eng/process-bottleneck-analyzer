@@ -3,9 +3,19 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from analyzer.metrics import automation_candidates, bottlenecks, cycle_times, load, prepare
+from analyzer.metrics import (BusinessCalendar, automation_candidates, bottlenecks, cycle_times, load, prepare,
+                              resource_load)
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+COLS = ["case_id", "process", "activity", "resource", "manual", "start", "end"]
+
+
+def make_log(rows, **kwargs):
+    df = pd.DataFrame(rows, columns=COLS)
+    df[["start", "end"]] = df[["start", "end"]].apply(pd.to_datetime)
+    return prepare(df, **kwargs)
 
 
 def tiny_log():
@@ -15,9 +25,7 @@ def tiny_log():
         ("C2", "Report", "Export", "a", True, "2026-12-08 08:00", "2026-12-08 09:00"),
         ("C2", "Report", "Review", "boss", True, "2026-12-08 10:00", "2026-12-08 11:00"),
     ]
-    df = pd.DataFrame(rows, columns=["case_id", "process", "activity", "resource", "manual", "start", "end"])
-    df[["start", "end"]] = df[["start", "end"]].apply(pd.to_datetime)
-    return prepare(df)
+    return make_log(rows)
 
 
 def test_wait_is_gap_between_activities():
@@ -42,7 +50,7 @@ def test_bottleneck_is_the_review_queue():
 def test_only_manual_work_is_ranked_for_automation():
     df = tiny_log()
     df.loc[df.activity == "Export", "manual"] = False
-    ac = automation_candidates(df, weeks=1)
+    ac = automation_candidates(df, weeks=1, min_runs=1)
     assert list(ac.index) == [("Report", "Review")]
 
 
@@ -57,3 +65,84 @@ def test_missing_columns_fail_loudly(tmp_path):
     p.write_text("case_id,start\nC1,2026-12-01\n")
     with pytest.raises(ValueError, match="missing columns"):
         load(p)
+
+
+# --- business hours ---------------------------------------------------------
+
+WEEKEND_GAP = [  # Friday 2026-12-04 ends 17:00, next step starts Monday 2026-12-07 09:00
+    ("C1", "Report", "Prepare", "a", True, "2026-12-04 16:00", "2026-12-04 17:00"),
+    ("C1", "Report", "Approve", "boss", True, "2026-12-07 09:00", "2026-12-07 09:30"),
+]
+
+
+def test_friday_to_monday_gap_is_one_business_hour():
+    df = make_log(WEEKEND_GAP)
+    assert df.loc[df.activity == "Approve", "wait_min"].item() == pytest.approx(60)
+    assert cycle_times(df).loc["Report", "median_cycle_h"] == 2.5  # Fri 16-18 + Mon 9-9:30
+
+
+def test_clock_time_mode_counts_nights_and_weekends():
+    df = make_log(WEEKEND_GAP, calendar=None)
+    assert df.loc[df.activity == "Approve", "wait_min"].item() == 64 * 60
+
+
+def test_holidays_and_custom_hours_are_skipped():
+    cal = BusinessCalendar(work_hours=(8, 17), holidays=("2026-12-07",))
+    df = make_log(WEEKEND_GAP, calendar=cal)
+    # Fri 17:00 -> Mon is a holiday -> Tue 08:00 opening: zero business minutes; starting Mon 09:00 waits 0.
+    assert df.loc[df.activity == "Approve", "wait_min"].item() == 0
+
+
+def test_overnight_gap_counts_only_working_minutes():
+    rows = [("C1", "R", "A", "a", True, "2026-12-01 17:30", "2026-12-01 17:45"),
+            ("C1", "R", "B", "b", True, "2026-12-02 10:00", "2026-12-02 10:15")]
+    df = make_log(rows)
+    assert df.loc[df.activity == "B", "wait_min"].item() == pytest.approx(15 + 60)
+
+
+def test_invalid_calendar_fails_loudly():
+    with pytest.raises(ValueError):
+        BusinessCalendar(work_hours=(18, 9))
+
+
+# --- edge cases ---------------------------------------------------------------
+
+def test_overlapping_activities_never_produce_negative_or_double_waits():
+    rows = [("C1", "R", "Long", "a", True, "2026-12-01 09:00", "2026-12-01 12:00"),
+            ("C1", "R", "Parallel", "b", True, "2026-12-01 10:00", "2026-12-01 11:00"),
+            ("C1", "R", "Next", "c", True, "2026-12-01 13:00", "2026-12-01 14:00")]
+    df = make_log(rows)
+    waits = df.set_index("activity")["wait_min"]
+    assert waits["Parallel"] == 0
+    assert waits["Next"] == 60  # measured from the latest end (12:00), not from Parallel's 11:00
+
+
+def test_single_run_activity_is_not_ranked_as_perfectly_repeatable():
+    rows = [("C1", "R", "Once", "a", True, "2026-12-01 09:00", "2026-12-01 10:00")]
+    rows += [(f"C{i}", "R", "Often", "a", True, f"2026-12-0{i} 09:00", f"2026-12-0{i} 09:30") for i in range(2, 6)]
+    ac = automation_candidates(make_log(rows), weeks=1)
+    assert ("R", "Once") not in ac.index
+    assert ("R", "Often") in ac.index
+
+
+@pytest.mark.parametrize("value,expected", [("TRUE", True), ("yes", True), ("1", True), ("False", False),
+                                            ("no", False), ("0", False)])
+def test_manual_column_as_text(value, expected):
+    rows = [("C1", "R", "A", "a", value, "2026-12-01 09:00", "2026-12-01 10:00")]
+    assert make_log(rows)["manual"].item() is expected
+
+
+def test_empty_log_after_filtering_returns_empty_tables():
+    df = tiny_log()
+    empty = df[df["process"] == "does not exist"]
+    assert cycle_times(empty).empty
+    assert bottlenecks(empty).empty
+    assert automation_candidates(empty).empty
+    assert resource_load(empty).empty
+
+
+def test_timezone_aware_timestamps_use_local_business_hours():
+    rows = [("C1", "R", "A", "a", True, "2026-12-04 16:00-05:00", "2026-12-04 17:00-05:00"),
+            ("C1", "R", "B", "b", True, "2026-12-07 09:00-05:00", "2026-12-07 09:30-05:00")]
+    df = make_log(rows)
+    assert df.loc[df.activity == "B", "wait_min"].item() == pytest.approx(60)
