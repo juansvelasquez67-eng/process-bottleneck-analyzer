@@ -19,13 +19,27 @@ def build_report(path: Path, calendar: BusinessCalendar | None = DEFAULT_CALENDA
     ct, bn, ac, rl = cycle_times(df), bottlenecks(df), automation_candidates(df), resource_load(df)
     top = bn.index[0]
     first = ac.index[0]
+    most_hours = ac["hours_per_month"].idxmax()
+    if calendar:
+        names, wd = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], sorted(calendar.workdays)
+        contiguous = wd == list(range(wd[0], wd[-1] + 1)) and len(wd) > 2
+        days = f"{names[wd[0]]}-{names[wd[-1]]}" if contiguous else ", ".join(names[d] for d in wd)
+        clock = f"business hours ({days}, {calendar.work_hours[0]:02d}:00-{calendar.work_hours[1]:02d}:00)"
+    else:
+        clock = "clock time (nights and weekends count as waiting)"
     lines = [
         "# Where the team loses time", "",
-        f"Event log: `{path.name}` · {df['case_id'].nunique()} cases · {len(df)} activities", "",
+        f"Event log: `{path.name}` · {df['case_id'].nunique()} cases · {len(df)} activities · "
+        f"waits and cycle times in {clock}", "",
         "## Headline", "",
         f"- Biggest queue: **{top[1]}** in *{top[0]}* — {bn.iloc[0]['share_of_all_wait']:.0%} of all waiting time, "
         f"{bn.iloc[0]['avg_wait_h']:.1f} h average wait, mostly on `{bn.iloc[0]['main_resource']}`.",
-        f"- First thing to automate: **{first[1]}** in *{first[0]}* — {ac.iloc[0]['hours_per_month']:.1f} h/month of steady manual work.",
+        f"- First thing to automate: **{first[1]}** in *{first[0]}* — {ac.iloc[0]['hours_per_month']:.1f} h/month "
+        f"of steady manual work (repeatability {ac.iloc[0]['repeatability']:.2f}).",
+        *([f"- Most manual hours: **{most_hours[1]}** in *{most_hours[0]}* — "
+           f"{ac.loc[most_hours, 'hours_per_month']:.1f} h/month, but repeatability is only "
+           f"{ac.loc[most_hours, 'repeatability']:.2f}: run-to-run time varies a lot, a sign of judgment work. "
+           f"It may suit an assistant better than full automation."] if most_hours != first else []),
         f"- Lowest flow efficiency: *{ct['flow_efficiency'].idxmin()}* — only {ct['flow_efficiency'].min():.0%} of its cycle time is actual work.",
         "", "## Cycle time by process", "", ct.to_markdown(), "",
         "## Bottlenecks (waiting in front of an activity)", "", bn.to_markdown(), "",

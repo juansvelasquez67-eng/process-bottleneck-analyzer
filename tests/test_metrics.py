@@ -166,3 +166,18 @@ def test_custom_column_mapping_and_single_timestamp(tmp_path):
     df = load(p, columns={"Ticket": "case_id", "Step": "activity", "Done at": "end"})
     assert df["work_min"].sum() == 0
     assert df.loc[df.activity == "Close", "wait_min"].item() == 120
+
+
+# --- synthetic sample log -------------------------------------------------------
+
+def test_sample_log_stays_inside_business_hours():
+    df = load(ROOT / "data" / "event_log.csv")
+    assert (df["start"].dt.day_of_week < 5).all()
+    assert (df["start"].dt.hour >= 9).all()
+    assert ((df["end"] - df["end"].dt.normalize()) <= pd.Timedelta(hours=18)).all()
+
+
+def test_sample_log_repeatability_changes_the_ranking():
+    ac = automation_candidates(load(ROOT / "data" / "event_log.csv"), top=20)
+    assert ac["repeatability"].max() - ac["repeatability"].min() > 0.4
+    assert ac["hours_per_month"].idxmax() != ac.index[0]  # most hours is not automatically first

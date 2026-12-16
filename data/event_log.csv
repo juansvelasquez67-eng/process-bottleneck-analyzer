@@ -1,707 +1,707 @@
 case_id,process,activity,resource,manual,start,end
-C0001,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-11T16:34,2026-09-11T17:06
-C0001,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-11T17:12,2026-09-11T18:48
-C0001,Weekly performance report,QA numbers,senior_1,True,2026-09-12T04:44,2026-09-12T05:26
-C0001,Weekly performance report,Write commentary,senior_1,True,2026-09-12T05:44,2026-09-12T06:38
-C0001,Weekly performance report,Manager review,manager_1,True,2026-09-12T20:12,2026-09-12T20:28
-C0001,Weekly performance report,Send to client,analyst_3,True,2026-09-12T21:26,2026-09-12T21:38
-C0002,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-07T08:12,2026-09-07T08:57
-C0002,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-07T09:09,2026-09-07T10:45
-C0002,Weekly performance report,QA numbers,senior_1,True,2026-09-07T18:04,2026-09-07T18:37
-C0002,Weekly performance report,Write commentary,analyst_3,True,2026-09-07T19:50,2026-09-07T20:36
-C0002,Weekly performance report,Manager review,manager_1,True,2026-09-08T04:26,2026-09-08T04:35
-C0002,Weekly performance report,Send to client,analyst_3,True,2026-09-08T05:49,2026-09-08T05:57
-C0003,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-08T12:20,2026-09-08T13:22
-C0003,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-08T13:26,2026-09-08T15:12
-C0003,Weekly performance report,QA numbers,senior_1,True,2026-09-08T20:05,2026-09-08T21:04
-C0003,Weekly performance report,Write commentary,senior_1,True,2026-09-08T21:33,2026-09-08T22:25
-C0003,Weekly performance report,Manager review,manager_1,True,2026-09-09T07:57,2026-09-09T08:22
-C0003,Weekly performance report,Send to client,analyst_3,True,2026-09-09T09:12,2026-09-09T09:21
-C0004,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-09T10:21,2026-09-09T10:35
-C0004,Ad-hoc data request,Query data,analyst_3,True,2026-09-09T10:52,2026-09-09T12:26
-C0004,Ad-hoc data request,Build chart,analyst_1,True,2026-09-09T12:29,2026-09-09T13:12
-C0004,Ad-hoc data request,Senior review,senior_1,True,2026-09-09T22:22,2026-09-09T22:39
-C0004,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-09T22:57,2026-09-09T23:08
-C0005,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-10T14:56,2026-09-10T15:23
-C0005,Ad-hoc data request,Query data,analyst_3,True,2026-09-10T16:29,2026-09-10T17:32
-C0005,Ad-hoc data request,Build chart,analyst_1,True,2026-09-10T17:42,2026-09-10T18:18
-C0005,Ad-hoc data request,Senior review,senior_1,True,2026-09-10T20:12,2026-09-10T20:21
-C0005,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-10T20:22,2026-09-10T20:35
-C0006,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-08T12:11,2026-09-08T12:32
-C0006,Ad-hoc data request,Query data,analyst_1,True,2026-09-08T13:30,2026-09-08T14:17
-C0006,Ad-hoc data request,Build chart,analyst_3,True,2026-09-08T14:20,2026-09-08T14:45
-C0006,Ad-hoc data request,Senior review,senior_1,True,2026-09-08T18:26,2026-09-08T18:39
-C0006,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-08T18:44,2026-09-08T18:50
-C0007,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-10T12:56,2026-09-10T13:11
-C0007,Ad-hoc data request,Query data,analyst_1,True,2026-09-10T17:58,2026-09-10T19:03
-C0007,Ad-hoc data request,Build chart,analyst_3,True,2026-09-10T19:08,2026-09-10T19:33
-C0007,Ad-hoc data request,Senior review,senior_1,True,2026-09-11T18:07,2026-09-11T18:25
-C0007,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-11T18:52,2026-09-11T19:08
-C0008,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-07T08:27,2026-09-07T08:43
-C0008,Ad-hoc data request,Query data,analyst_2,True,2026-09-07T11:10,2026-09-07T12:09
-C0008,Ad-hoc data request,Build chart,analyst_3,True,2026-09-07T12:25,2026-09-07T13:02
-C0008,Ad-hoc data request,Senior review,senior_1,True,2026-09-07T14:35,2026-09-07T14:48
-C0008,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-07T14:52,2026-09-07T14:58
-C0009,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-11T09:18,2026-09-11T09:39
-C0009,Ad-hoc data request,Query data,analyst_1,True,2026-09-11T12:25,2026-09-11T13:39
-C0009,Ad-hoc data request,Build chart,analyst_1,True,2026-09-11T13:41,2026-09-11T14:14
-C0009,Ad-hoc data request,Senior review,senior_1,True,2026-09-11T16:53,2026-09-11T16:58
-C0009,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-11T17:12,2026-09-11T17:21
-C0010,Dashboard data load,Scheduled load,system,False,2026-09-11T12:00,2026-09-11T12:06
-C0010,Dashboard data load,Spot-check load,analyst_3,True,2026-09-11T14:02,2026-09-11T14:11
-C0011,Dashboard data load,Scheduled load,system,False,2026-09-09T08:00,2026-09-09T08:06
-C0011,Dashboard data load,Spot-check load,analyst_3,True,2026-09-09T08:19,2026-09-09T08:29
-C0012,Dashboard data load,Scheduled load,system,False,2026-09-09T09:00,2026-09-09T09:05
-C0012,Dashboard data load,Spot-check load,analyst_3,True,2026-09-09T13:05,2026-09-09T13:15
-C0013,Dashboard data load,Scheduled load,system,False,2026-09-09T10:00,2026-09-09T10:06
-C0013,Dashboard data load,Spot-check load,analyst_3,True,2026-09-09T16:14,2026-09-09T16:26
-C0014,Dashboard data load,Scheduled load,system,False,2026-09-07T14:00,2026-09-07T14:04
-C0014,Dashboard data load,Spot-check load,analyst_3,True,2026-09-07T15:30,2026-09-07T15:40
-C0015,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-14T09:01,2026-09-14T10:09
-C0015,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-14T10:24,2026-09-14T11:52
-C0015,Weekly performance report,QA numbers,senior_1,True,2026-09-14T17:40,2026-09-14T18:22
-C0015,Weekly performance report,Write commentary,senior_1,True,2026-09-14T19:07,2026-09-14T20:02
-C0015,Weekly performance report,Manager review,manager_1,True,2026-09-15T05:52,2026-09-15T06:13
-C0015,Weekly performance report,Send to client,analyst_3,True,2026-09-15T07:44,2026-09-15T07:57
-C0016,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-16T08:27,2026-09-16T09:22
-C0016,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-16T10:04,2026-09-16T11:58
-C0016,Weekly performance report,QA numbers,senior_1,True,2026-09-16T22:45,2026-09-16T23:06
-C0016,Weekly performance report,Write commentary,analyst_3,True,2026-09-17T00:08,2026-09-17T01:19
-C0016,Weekly performance report,Manager review,manager_1,True,2026-09-17T04:38,2026-09-17T04:50
-C0016,Weekly performance report,Send to client,analyst_3,True,2026-09-17T06:57,2026-09-17T07:09
-C0017,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-15T14:32,2026-09-15T15:18
-C0017,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-15T16:13,2026-09-15T17:54
-C0017,Weekly performance report,QA numbers,senior_1,True,2026-09-16T06:20,2026-09-16T07:07
-C0017,Weekly performance report,Write commentary,analyst_3,True,2026-09-16T07:22,2026-09-16T08:18
-C0017,Weekly performance report,Manager review,manager_1,True,2026-09-16T13:07,2026-09-16T13:29
-C0017,Weekly performance report,Send to client,analyst_3,True,2026-09-16T14:36,2026-09-16T14:48
-C0018,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-14T18:14,2026-09-14T18:42
-C0018,Ad-hoc data request,Query data,analyst_3,True,2026-09-14T19:34,2026-09-14T20:41
-C0018,Ad-hoc data request,Build chart,analyst_2,True,2026-09-14T21:28,2026-09-14T22:02
-C0018,Ad-hoc data request,Senior review,senior_1,True,2026-09-14T23:43,2026-09-14T23:58
-C0018,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-15T00:06,2026-09-15T00:17
-C0019,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-14T11:27,2026-09-14T11:48
-C0019,Ad-hoc data request,Query data,analyst_3,True,2026-09-14T13:56,2026-09-14T15:09
-C0019,Ad-hoc data request,Build chart,analyst_2,True,2026-09-14T15:16,2026-09-14T15:28
-C0019,Ad-hoc data request,Senior review,senior_1,True,2026-09-14T17:50,2026-09-14T18:04
-C0019,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-14T18:10,2026-09-14T18:16
-C0020,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-16T16:46,2026-09-16T16:59
-C0020,Ad-hoc data request,Query data,analyst_3,True,2026-09-16T17:59,2026-09-16T18:57
-C0020,Ad-hoc data request,Build chart,analyst_3,True,2026-09-16T20:08,2026-09-16T20:53
-C0020,Ad-hoc data request,Senior review,senior_1,True,2026-09-17T00:48,2026-09-17T01:08
-C0020,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-17T01:26,2026-09-17T01:32
-C0021,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-18T16:13,2026-09-18T16:26
-C0021,Ad-hoc data request,Query data,analyst_3,True,2026-09-18T19:37,2026-09-18T20:52
-C0021,Ad-hoc data request,Build chart,analyst_1,True,2026-09-18T22:54,2026-09-18T23:21
-C0021,Ad-hoc data request,Senior review,senior_1,True,2026-09-19T09:35,2026-09-19T09:52
-C0021,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-19T09:59,2026-09-19T10:06
-C0022,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-14T13:04,2026-09-14T13:25
-C0022,Ad-hoc data request,Query data,analyst_2,True,2026-09-14T17:18,2026-09-14T18:05
-C0022,Ad-hoc data request,Build chart,analyst_2,True,2026-09-14T18:26,2026-09-14T19:03
-C0022,Ad-hoc data request,Senior review,senior_1,True,2026-09-15T06:45,2026-09-15T07:00
-C0022,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-15T08:16,2026-09-15T08:27
-C0023,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-14T12:02,2026-09-14T12:32
-C0023,Ad-hoc data request,Query data,analyst_3,True,2026-09-14T15:38,2026-09-14T16:44
-C0023,Ad-hoc data request,Build chart,analyst_3,True,2026-09-14T17:53,2026-09-14T18:26
-C0023,Ad-hoc data request,Senior review,senior_1,True,2026-09-15T09:06,2026-09-15T09:17
-C0023,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-15T09:43,2026-09-15T09:48
-C0024,Monthly survey refresh,Download survey export,analyst_2,True,2026-09-15T11:44,2026-09-15T12:02
-C0024,Monthly survey refresh,Validate and flag errors,analyst_2,True,2026-09-15T12:47,2026-09-15T16:57
-C0024,Monthly survey refresh,Draft insights,senior_1,True,2026-09-16T01:55,2026-09-16T03:12
-C0024,Monthly survey refresh,Build deck charts,designer_1,True,2026-09-16T07:34,2026-09-16T10:53
-C0024,Monthly survey refresh,Manager review,manager_1,True,2026-09-19T21:50,2026-09-19T22:10
-C0025,Dashboard data load,Scheduled load,system,False,2026-09-14T12:00,2026-09-14T12:04
-C0025,Dashboard data load,Spot-check load,analyst_3,True,2026-09-14T14:52,2026-09-14T15:08
-C0026,Dashboard data load,Scheduled load,system,False,2026-09-18T14:00,2026-09-18T14:05
-C0026,Dashboard data load,Spot-check load,analyst_3,True,2026-09-18T16:07,2026-09-18T16:16
-C0027,Dashboard data load,Scheduled load,system,False,2026-09-17T14:00,2026-09-17T14:04
-C0027,Dashboard data load,Spot-check load,analyst_3,True,2026-09-17T15:01,2026-09-17T15:09
-C0028,Dashboard data load,Scheduled load,system,False,2026-09-17T12:00,2026-09-17T12:05
-C0028,Dashboard data load,Spot-check load,analyst_3,True,2026-09-17T12:25,2026-09-17T12:35
-C0029,Dashboard data load,Scheduled load,system,False,2026-09-15T13:00,2026-09-15T13:05
-C0029,Dashboard data load,Spot-check load,analyst_3,True,2026-09-15T13:11,2026-09-15T13:21
-C0030,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-23T09:58,2026-09-23T10:44
-C0030,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-23T11:05,2026-09-23T11:56
-C0030,Weekly performance report,QA numbers,senior_1,True,2026-09-24T00:35,2026-09-24T01:06
-C0030,Weekly performance report,Write commentary,senior_1,True,2026-09-24T01:09,2026-09-24T01:50
-C0030,Weekly performance report,Manager review,manager_1,True,2026-09-24T13:25,2026-09-24T13:38
-C0030,Weekly performance report,Send to client,analyst_3,True,2026-09-24T14:23,2026-09-24T14:35
-C0031,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-22T13:59,2026-09-22T14:31
-C0031,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-22T15:41,2026-09-22T17:03
-C0031,Weekly performance report,QA numbers,senior_1,True,2026-09-22T19:31,2026-09-22T20:19
-C0031,Weekly performance report,Write commentary,senior_1,True,2026-09-23T00:41,2026-09-23T01:49
-C0031,Weekly performance report,Manager review,manager_1,True,2026-09-23T06:19,2026-09-23T06:42
-C0031,Weekly performance report,Send to client,analyst_3,True,2026-09-23T07:16,2026-09-23T07:29
-C0032,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-22T11:59,2026-09-22T12:39
-C0032,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-22T12:42,2026-09-22T13:53
-C0032,Weekly performance report,QA numbers,senior_1,True,2026-09-22T15:06,2026-09-22T15:42
-C0032,Weekly performance report,Write commentary,senior_1,True,2026-09-22T17:06,2026-09-22T18:02
-C0032,Weekly performance report,Manager review,manager_1,True,2026-09-23T03:54,2026-09-23T04:11
-C0032,Weekly performance report,Send to client,analyst_3,True,2026-09-23T04:14,2026-09-23T04:21
-C0033,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-22T08:54,2026-09-22T09:12
-C0033,Ad-hoc data request,Query data,analyst_1,True,2026-09-22T18:29,2026-09-22T19:35
-C0033,Ad-hoc data request,Build chart,analyst_3,True,2026-09-22T19:39,2026-09-22T20:07
-C0033,Ad-hoc data request,Senior review,senior_1,True,2026-09-23T01:05,2026-09-23T01:20
-C0033,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-23T01:37,2026-09-23T01:45
-C0034,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-24T12:40,2026-09-24T13:08
-C0034,Ad-hoc data request,Query data,analyst_2,True,2026-09-24T13:32,2026-09-24T14:34
-C0034,Ad-hoc data request,Build chart,analyst_3,True,2026-09-24T14:47,2026-09-24T15:05
-C0034,Ad-hoc data request,Senior review,senior_1,True,2026-09-24T16:32,2026-09-24T16:53
-C0034,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-24T17:05,2026-09-24T17:19
-C0035,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-24T15:39,2026-09-24T16:04
-C0035,Ad-hoc data request,Query data,analyst_2,True,2026-09-24T17:49,2026-09-24T18:36
-C0035,Ad-hoc data request,Build chart,analyst_3,True,2026-09-24T19:48,2026-09-24T20:29
-C0035,Ad-hoc data request,Senior review,senior_1,True,2026-09-25T07:21,2026-09-25T07:41
-C0035,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-25T08:49,2026-09-25T09:04
-C0036,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-23T16:15,2026-09-23T16:37
-C0036,Ad-hoc data request,Query data,analyst_2,True,2026-09-23T16:45,2026-09-23T17:55
-C0036,Ad-hoc data request,Build chart,analyst_3,True,2026-09-23T18:05,2026-09-23T18:48
-C0036,Ad-hoc data request,Senior review,senior_1,True,2026-09-24T13:26,2026-09-24T13:46
-C0036,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-24T13:54,2026-09-24T14:07
-C0037,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-22T15:05,2026-09-22T15:22
-C0037,Ad-hoc data request,Query data,analyst_3,True,2026-09-22T16:53,2026-09-22T17:04
-C0037,Ad-hoc data request,Build chart,analyst_1,True,2026-09-22T17:11,2026-09-22T18:02
-C0037,Ad-hoc data request,Senior review,senior_1,True,2026-09-23T05:30,2026-09-23T05:46
-C0037,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-23T06:26,2026-09-23T06:36
-C0038,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-24T13:48,2026-09-24T14:09
-C0038,Ad-hoc data request,Query data,analyst_2,True,2026-09-24T14:21,2026-09-24T14:59
-C0038,Ad-hoc data request,Build chart,analyst_2,True,2026-09-24T15:09,2026-09-24T15:34
-C0038,Ad-hoc data request,Senior review,senior_1,True,2026-09-25T18:53,2026-09-25T19:12
-C0038,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-25T19:43,2026-09-25T19:53
-C0039,Dashboard data load,Scheduled load,system,False,2026-09-24T09:00,2026-09-24T09:04
-C0039,Dashboard data load,Spot-check load,analyst_3,True,2026-09-24T10:59,2026-09-24T11:10
-C0040,Dashboard data load,Scheduled load,system,False,2026-09-24T11:00,2026-09-24T11:06
-C0040,Dashboard data load,Spot-check load,analyst_3,True,2026-09-24T12:06,2026-09-24T12:14
-C0041,Dashboard data load,Scheduled load,system,False,2026-09-24T13:00,2026-09-24T13:05
-C0041,Dashboard data load,Spot-check load,analyst_3,True,2026-09-24T15:33,2026-09-24T15:42
-C0042,Dashboard data load,Scheduled load,system,False,2026-09-21T08:00,2026-09-21T08:06
-C0042,Dashboard data load,Spot-check load,analyst_3,True,2026-09-21T10:45,2026-09-21T10:53
-C0043,Dashboard data load,Scheduled load,system,False,2026-09-21T10:00,2026-09-21T10:04
-C0043,Dashboard data load,Spot-check load,analyst_3,True,2026-09-21T10:13,2026-09-21T10:29
-C0044,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-29T12:16,2026-09-29T12:59
-C0044,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-29T14:47,2026-09-29T16:18
-C0044,Weekly performance report,QA numbers,senior_1,True,2026-09-29T17:52,2026-09-29T18:44
-C0044,Weekly performance report,Write commentary,analyst_3,True,2026-09-29T20:35,2026-09-29T21:51
-C0044,Weekly performance report,Manager review,manager_1,True,2026-09-29T23:44,2026-09-30T00:09
-C0044,Weekly performance report,Send to client,analyst_3,True,2026-09-30T00:35,2026-09-30T00:46
-C0045,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-01T11:55,2026-10-01T12:48
-C0045,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-01T13:02,2026-10-01T14:30
-C0045,Weekly performance report,QA numbers,senior_1,True,2026-10-02T21:00,2026-10-02T21:22
-C0045,Weekly performance report,Write commentary,analyst_3,True,2026-10-02T21:55,2026-10-02T23:19
-C0045,Weekly performance report,Manager review,manager_1,True,2026-10-03T04:08,2026-10-03T04:35
-C0045,Weekly performance report,Send to client,analyst_3,True,2026-10-03T05:35,2026-10-03T05:45
-C0046,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-02T15:28,2026-10-02T16:06
-C0046,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-02T16:35,2026-10-02T18:23
-C0046,Weekly performance report,QA numbers,senior_1,True,2026-10-03T04:09,2026-10-03T04:49
-C0046,Weekly performance report,Write commentary,senior_1,True,2026-10-03T05:19,2026-10-03T06:15
-C0046,Weekly performance report,Manager review,manager_1,True,2026-10-03T18:15,2026-10-03T18:43
-C0046,Weekly performance report,Send to client,analyst_3,True,2026-10-03T19:23,2026-10-03T19:31
-C0047,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-28T14:30,2026-09-28T14:54
-C0047,Ad-hoc data request,Query data,analyst_3,True,2026-09-28T18:32,2026-09-28T19:34
-C0047,Ad-hoc data request,Build chart,analyst_1,True,2026-09-28T19:43,2026-09-28T20:05
-C0047,Ad-hoc data request,Senior review,senior_1,True,2026-09-28T23:46,2026-09-28T23:55
-C0047,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-29T00:05,2026-09-29T00:09
-C0048,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-29T15:14,2026-09-29T15:29
-C0048,Ad-hoc data request,Query data,analyst_1,True,2026-09-29T15:39,2026-09-29T16:31
-C0048,Ad-hoc data request,Build chart,analyst_2,True,2026-09-29T16:48,2026-09-29T17:05
-C0048,Ad-hoc data request,Senior review,senior_1,True,2026-09-29T19:56,2026-09-29T20:08
-C0048,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-29T20:10,2026-09-29T20:21
-C0049,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-30T16:09,2026-09-30T16:37
-C0049,Ad-hoc data request,Query data,analyst_3,True,2026-09-30T17:24,2026-09-30T18:32
-C0049,Ad-hoc data request,Build chart,analyst_2,True,2026-09-30T19:11,2026-09-30T19:37
-C0049,Ad-hoc data request,Senior review,senior_1,True,2026-10-01T14:34,2026-10-01T14:47
-C0049,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-01T15:04,2026-10-01T15:17
-C0050,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-01T11:00,2026-10-01T11:27
-C0050,Ad-hoc data request,Query data,analyst_2,True,2026-10-01T12:02,2026-10-01T12:57
-C0050,Ad-hoc data request,Build chart,analyst_3,True,2026-10-01T13:50,2026-10-01T14:31
-C0050,Ad-hoc data request,Senior review,senior_1,True,2026-10-01T18:26,2026-10-01T18:42
-C0050,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-01T19:22,2026-10-01T19:31
-C0051,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-02T12:46,2026-10-02T13:10
-C0051,Ad-hoc data request,Query data,analyst_1,True,2026-10-02T16:01,2026-10-02T17:10
-C0051,Ad-hoc data request,Build chart,analyst_1,True,2026-10-02T17:17,2026-10-02T17:43
-C0051,Ad-hoc data request,Senior review,senior_1,True,2026-10-03T00:00,2026-10-03T00:06
-C0051,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-03T00:08,2026-10-03T00:16
-C0052,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-30T17:09,2026-09-30T17:27
-C0052,Ad-hoc data request,Query data,analyst_1,True,2026-09-30T22:02,2026-09-30T23:12
-C0052,Ad-hoc data request,Build chart,analyst_3,True,2026-09-30T23:13,2026-09-30T23:41
-C0052,Ad-hoc data request,Senior review,senior_1,True,2026-10-01T04:04,2026-10-01T04:18
-C0052,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-01T04:38,2026-10-01T04:50
-C0053,Dashboard data load,Scheduled load,system,False,2026-09-30T13:00,2026-09-30T13:04
-C0053,Dashboard data load,Spot-check load,analyst_3,True,2026-09-30T15:06,2026-09-30T15:12
-C0054,Dashboard data load,Scheduled load,system,False,2026-10-01T14:00,2026-10-01T14:04
-C0054,Dashboard data load,Spot-check load,analyst_3,True,2026-10-01T19:50,2026-10-01T20:01
-C0055,Dashboard data load,Scheduled load,system,False,2026-10-02T13:00,2026-10-02T13:02
-C0055,Dashboard data load,Spot-check load,analyst_3,True,2026-10-02T15:16,2026-10-02T15:25
-C0056,Dashboard data load,Scheduled load,system,False,2026-10-01T09:00,2026-10-01T09:02
-C0056,Dashboard data load,Spot-check load,analyst_3,True,2026-10-01T13:06,2026-10-01T13:18
-C0057,Dashboard data load,Scheduled load,system,False,2026-09-30T09:00,2026-09-30T09:04
-C0057,Dashboard data load,Spot-check load,analyst_3,True,2026-09-30T10:44,2026-09-30T10:52
-C0058,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-05T11:02,2026-10-05T12:16
-C0058,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-05T13:29,2026-10-05T14:59
-C0058,Weekly performance report,QA numbers,senior_1,True,2026-10-06T14:59,2026-10-06T15:37
-C0058,Weekly performance report,Write commentary,senior_1,True,2026-10-06T16:22,2026-10-06T17:27
-C0058,Weekly performance report,Manager review,manager_1,True,2026-10-07T07:11,2026-10-07T07:36
-C0058,Weekly performance report,Send to client,analyst_3,True,2026-10-07T08:30,2026-10-07T08:40
-C0059,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-08T11:24,2026-10-08T12:17
-C0059,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-08T12:46,2026-10-08T14:43
-C0059,Weekly performance report,QA numbers,senior_1,True,2026-10-08T21:21,2026-10-08T21:56
-C0059,Weekly performance report,Write commentary,senior_1,True,2026-10-09T02:51,2026-10-09T03:40
-C0059,Weekly performance report,Manager review,manager_1,True,2026-10-09T13:34,2026-10-09T13:59
-C0059,Weekly performance report,Send to client,analyst_3,True,2026-10-09T14:29,2026-10-09T14:40
-C0060,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-09T14:43,2026-10-09T15:34
-C0060,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-09T16:20,2026-10-09T18:38
-C0060,Weekly performance report,QA numbers,senior_1,True,2026-10-10T15:21,2026-10-10T16:09
-C0060,Weekly performance report,Write commentary,senior_1,True,2026-10-10T17:21,2026-10-10T18:21
-C0060,Weekly performance report,Manager review,manager_1,True,2026-10-11T02:25,2026-10-11T02:50
-C0060,Weekly performance report,Send to client,analyst_3,True,2026-10-11T03:00,2026-10-11T03:14
-C0061,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-09T12:54,2026-10-09T13:09
-C0061,Ad-hoc data request,Query data,analyst_1,True,2026-10-09T13:28,2026-10-09T14:28
-C0061,Ad-hoc data request,Build chart,analyst_1,True,2026-10-09T15:20,2026-10-09T15:50
-C0061,Ad-hoc data request,Senior review,senior_1,True,2026-10-09T19:18,2026-10-09T19:29
-C0061,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-09T20:05,2026-10-09T20:13
-C0062,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-09T19:47,2026-10-09T20:04
-C0062,Ad-hoc data request,Query data,analyst_3,True,2026-10-09T20:30,2026-10-09T21:55
-C0062,Ad-hoc data request,Build chart,analyst_3,True,2026-10-09T21:58,2026-10-09T22:30
-C0062,Ad-hoc data request,Senior review,senior_1,True,2026-10-10T02:46,2026-10-10T02:58
-C0062,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-10T03:04,2026-10-10T03:15
-C0063,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-08T11:15,2026-10-08T11:31
-C0063,Ad-hoc data request,Query data,analyst_1,True,2026-10-08T13:43,2026-10-08T14:48
-C0063,Ad-hoc data request,Build chart,analyst_2,True,2026-10-08T14:52,2026-10-08T15:23
-C0063,Ad-hoc data request,Senior review,senior_1,True,2026-10-09T00:24,2026-10-09T00:38
-C0063,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-09T01:10,2026-10-09T01:16
-C0064,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-08T17:57,2026-10-08T18:17
-C0064,Ad-hoc data request,Query data,analyst_3,True,2026-10-08T21:14,2026-10-08T22:34
-C0064,Ad-hoc data request,Build chart,analyst_2,True,2026-10-08T22:41,2026-10-08T23:06
-C0064,Ad-hoc data request,Senior review,senior_1,True,2026-10-09T21:16,2026-10-09T21:29
-C0064,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-09T23:02,2026-10-09T23:12
-C0065,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-07T09:53,2026-10-07T10:07
-C0065,Ad-hoc data request,Query data,analyst_2,True,2026-10-07T10:21,2026-10-07T11:16
-C0065,Ad-hoc data request,Build chart,analyst_2,True,2026-10-07T11:55,2026-10-07T12:30
-C0065,Ad-hoc data request,Senior review,senior_1,True,2026-10-07T17:15,2026-10-07T17:28
-C0065,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-07T17:33,2026-10-07T17:43
-C0066,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-06T09:51,2026-10-06T10:16
-C0066,Ad-hoc data request,Query data,analyst_1,True,2026-10-06T10:28,2026-10-06T11:32
-C0066,Ad-hoc data request,Build chart,analyst_1,True,2026-10-06T11:33,2026-10-06T12:11
-C0066,Ad-hoc data request,Senior review,senior_1,True,2026-10-06T15:31,2026-10-06T15:46
-C0066,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-06T17:04,2026-10-06T17:15
-C0067,Dashboard data load,Scheduled load,system,False,2026-10-07T11:00,2026-10-07T11:05
-C0067,Dashboard data load,Spot-check load,analyst_3,True,2026-10-07T14:59,2026-10-07T15:07
-C0068,Dashboard data load,Scheduled load,system,False,2026-10-09T12:00,2026-10-09T12:04
-C0068,Dashboard data load,Spot-check load,analyst_3,True,2026-10-09T12:58,2026-10-09T13:09
-C0069,Dashboard data load,Scheduled load,system,False,2026-10-05T12:00,2026-10-05T12:05
-C0069,Dashboard data load,Spot-check load,analyst_3,True,2026-10-05T12:47,2026-10-05T12:56
-C0070,Dashboard data load,Scheduled load,system,False,2026-10-09T13:00,2026-10-09T13:05
-C0070,Dashboard data load,Spot-check load,analyst_3,True,2026-10-09T13:58,2026-10-09T14:06
-C0071,Dashboard data load,Scheduled load,system,False,2026-10-07T12:00,2026-10-07T12:04
-C0071,Dashboard data load,Spot-check load,analyst_3,True,2026-10-07T14:38,2026-10-07T14:50
-C0072,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-12T14:04,2026-10-12T15:14
-C0072,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-12T15:18,2026-10-12T16:25
-C0072,Weekly performance report,QA numbers,senior_1,True,2026-10-12T20:25,2026-10-12T21:06
-C0072,Weekly performance report,Write commentary,senior_1,True,2026-10-12T21:43,2026-10-12T22:56
-C0072,Weekly performance report,Manager review,manager_1,True,2026-10-13T03:01,2026-10-13T03:17
-C0072,Weekly performance report,Send to client,analyst_3,True,2026-10-13T04:07,2026-10-13T04:16
-C0073,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-16T09:07,2026-10-16T10:17
-C0073,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-16T10:27,2026-10-16T12:10
-C0073,Weekly performance report,QA numbers,senior_1,True,2026-10-17T05:56,2026-10-17T06:32
-C0073,Weekly performance report,Write commentary,analyst_3,True,2026-10-17T08:21,2026-10-17T09:27
-C0073,Weekly performance report,Manager review,manager_1,True,2026-10-17T12:26,2026-10-17T12:41
-C0073,Weekly performance report,Send to client,analyst_3,True,2026-10-17T13:03,2026-10-17T13:11
-C0074,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-16T13:01,2026-10-16T13:30
-C0074,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-16T13:35,2026-10-16T15:00
-C0074,Weekly performance report,QA numbers,senior_1,True,2026-10-16T16:15,2026-10-16T16:57
-C0074,Weekly performance report,Write commentary,analyst_3,True,2026-10-16T17:20,2026-10-16T18:08
-C0074,Weekly performance report,Manager review,manager_1,True,2026-10-16T18:57,2026-10-16T19:17
-C0074,Weekly performance report,Send to client,analyst_3,True,2026-10-16T20:34,2026-10-16T20:44
-C0075,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-15T12:07,2026-10-15T12:22
-C0075,Ad-hoc data request,Query data,analyst_2,True,2026-10-15T17:15,2026-10-15T18:01
-C0075,Ad-hoc data request,Build chart,analyst_2,True,2026-10-15T18:21,2026-10-15T18:48
-C0075,Ad-hoc data request,Senior review,senior_1,True,2026-10-16T09:22,2026-10-16T09:39
-C0075,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-16T09:43,2026-10-16T09:51
-C0076,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-16T12:58,2026-10-16T13:08
-C0076,Ad-hoc data request,Query data,analyst_2,True,2026-10-16T17:54,2026-10-16T19:07
-C0076,Ad-hoc data request,Build chart,analyst_3,True,2026-10-16T19:46,2026-10-16T20:26
-C0076,Ad-hoc data request,Senior review,senior_1,True,2026-10-16T23:32,2026-10-16T23:44
-C0076,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-17T00:48,2026-10-17T00:59
-C0077,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-13T20:15,2026-10-13T20:32
-C0077,Ad-hoc data request,Query data,analyst_3,True,2026-10-13T21:50,2026-10-13T23:16
-C0077,Ad-hoc data request,Build chart,analyst_2,True,2026-10-13T23:27,2026-10-14T00:07
-C0077,Ad-hoc data request,Senior review,senior_1,True,2026-10-14T22:39,2026-10-14T23:05
-C0077,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-15T00:05,2026-10-15T00:08
-C0078,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-16T14:43,2026-10-16T14:59
-C0078,Ad-hoc data request,Query data,analyst_1,True,2026-10-16T19:40,2026-10-16T20:27
-C0078,Ad-hoc data request,Build chart,analyst_3,True,2026-10-16T20:49,2026-10-16T21:30
-C0078,Ad-hoc data request,Senior review,senior_1,True,2026-10-17T21:37,2026-10-17T21:58
-C0078,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-17T22:08,2026-10-17T22:18
-C0079,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-12T20:01,2026-10-12T20:20
-C0079,Ad-hoc data request,Query data,analyst_1,True,2026-10-12T21:20,2026-10-12T22:08
-C0079,Ad-hoc data request,Build chart,analyst_2,True,2026-10-12T22:19,2026-10-12T22:57
-C0079,Ad-hoc data request,Senior review,senior_1,True,2026-10-13T17:15,2026-10-13T17:28
-C0079,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-13T18:32,2026-10-13T18:44
-C0080,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-15T00:14,2026-10-15T00:36
-C0080,Ad-hoc data request,Query data,analyst_1,True,2026-10-15T05:12,2026-10-15T06:06
-C0080,Ad-hoc data request,Build chart,analyst_1,True,2026-10-15T06:12,2026-10-15T06:59
-C0080,Ad-hoc data request,Senior review,senior_1,True,2026-10-15T13:05,2026-10-15T13:12
-C0080,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-15T13:18,2026-10-15T13:29
-C0081,Dashboard data load,Scheduled load,system,False,2026-10-14T14:00,2026-10-14T14:04
-C0081,Dashboard data load,Spot-check load,analyst_3,True,2026-10-14T17:49,2026-10-14T18:02
-C0082,Dashboard data load,Scheduled load,system,False,2026-10-15T08:00,2026-10-15T08:06
-C0082,Dashboard data load,Spot-check load,analyst_3,True,2026-10-15T08:51,2026-10-15T09:00
-C0083,Dashboard data load,Scheduled load,system,False,2026-10-14T09:00,2026-10-14T09:06
-C0083,Dashboard data load,Spot-check load,analyst_3,True,2026-10-14T11:12,2026-10-14T11:21
-C0084,Dashboard data load,Scheduled load,system,False,2026-10-16T12:00,2026-10-16T12:05
-C0084,Dashboard data load,Spot-check load,analyst_3,True,2026-10-16T23:26,2026-10-16T23:37
-C0085,Dashboard data load,Scheduled load,system,False,2026-10-14T09:00,2026-10-14T09:04
-C0085,Dashboard data load,Spot-check load,analyst_3,True,2026-10-14T10:56,2026-10-14T11:11
-C0086,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-19T08:54,2026-10-19T09:51
-C0086,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-19T10:14,2026-10-19T11:18
-C0086,Weekly performance report,QA numbers,senior_1,True,2026-10-19T14:40,2026-10-19T15:26
-C0086,Weekly performance report,Write commentary,senior_1,True,2026-10-19T16:00,2026-10-19T16:56
-C0086,Weekly performance report,Manager review,manager_1,True,2026-10-20T16:22,2026-10-20T16:48
-C0086,Weekly performance report,Send to client,analyst_3,True,2026-10-20T21:13,2026-10-20T21:25
-C0087,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-19T11:03,2026-10-19T11:51
-C0087,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-19T12:15,2026-10-19T13:32
-C0087,Weekly performance report,QA numbers,senior_1,True,2026-10-20T04:49,2026-10-20T05:21
-C0087,Weekly performance report,Write commentary,senior_1,True,2026-10-20T06:46,2026-10-20T07:59
-C0087,Weekly performance report,Manager review,manager_1,True,2026-10-20T21:30,2026-10-20T21:44
-C0087,Weekly performance report,Send to client,analyst_3,True,2026-10-20T21:51,2026-10-20T21:57
-C0088,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-20T10:40,2026-10-20T11:31
-C0088,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-20T12:29,2026-10-20T13:45
-C0088,Weekly performance report,QA numbers,senior_1,True,2026-10-20T22:50,2026-10-20T23:25
-C0088,Weekly performance report,Write commentary,senior_1,True,2026-10-21T01:07,2026-10-21T02:14
-C0088,Weekly performance report,Manager review,manager_1,True,2026-10-21T16:17,2026-10-21T16:35
-C0088,Weekly performance report,Send to client,analyst_3,True,2026-10-21T18:14,2026-10-21T18:20
-C0089,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-20T16:05,2026-10-20T16:24
-C0089,Ad-hoc data request,Query data,analyst_2,True,2026-10-20T19:33,2026-10-20T20:33
-C0089,Ad-hoc data request,Build chart,analyst_3,True,2026-10-20T20:50,2026-10-20T21:24
-C0089,Ad-hoc data request,Senior review,senior_1,True,2026-10-21T00:25,2026-10-21T00:37
-C0089,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-21T01:20,2026-10-21T01:28
-C0090,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-19T19:52,2026-10-19T20:14
-C0090,Ad-hoc data request,Query data,analyst_3,True,2026-10-19T21:36,2026-10-19T22:46
-C0090,Ad-hoc data request,Build chart,analyst_2,True,2026-10-19T23:40,2026-10-20T00:10
-C0090,Ad-hoc data request,Senior review,senior_1,True,2026-10-20T05:12,2026-10-20T05:26
-C0090,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-20T06:02,2026-10-20T06:13
-C0091,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-20T14:27,2026-10-20T14:46
-C0091,Ad-hoc data request,Query data,analyst_3,True,2026-10-20T17:30,2026-10-20T18:41
-C0091,Ad-hoc data request,Build chart,analyst_2,True,2026-10-20T18:46,2026-10-20T19:17
-C0091,Ad-hoc data request,Senior review,senior_1,True,2026-10-21T01:47,2026-10-21T01:53
-C0091,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-21T02:27,2026-10-21T02:38
-C0092,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-23T10:24,2026-10-23T10:51
-C0092,Ad-hoc data request,Query data,analyst_1,True,2026-10-23T12:05,2026-10-23T13:25
-C0092,Ad-hoc data request,Build chart,analyst_3,True,2026-10-23T13:39,2026-10-23T13:58
-C0092,Ad-hoc data request,Senior review,senior_1,True,2026-10-23T15:56,2026-10-23T16:20
-C0092,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-23T16:35,2026-10-23T16:45
-C0093,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-23T22:43,2026-10-23T23:01
-C0093,Ad-hoc data request,Query data,analyst_1,True,2026-10-24T04:10,2026-10-24T05:24
-C0093,Ad-hoc data request,Build chart,analyst_1,True,2026-10-24T05:38,2026-10-24T06:21
-C0093,Ad-hoc data request,Senior review,senior_1,True,2026-10-24T08:18,2026-10-24T08:31
-C0093,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-24T08:51,2026-10-24T09:02
-C0094,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-20T14:31,2026-10-20T14:49
-C0094,Ad-hoc data request,Query data,analyst_2,True,2026-10-20T17:05,2026-10-20T18:21
-C0094,Ad-hoc data request,Build chart,analyst_3,True,2026-10-20T18:27,2026-10-20T18:55
-C0094,Ad-hoc data request,Senior review,senior_1,True,2026-10-20T21:31,2026-10-20T21:47
-C0094,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-20T22:16,2026-10-20T22:22
-C0095,Dashboard data load,Scheduled load,system,False,2026-10-20T10:00,2026-10-20T10:04
-C0095,Dashboard data load,Spot-check load,analyst_3,True,2026-10-20T11:25,2026-10-20T11:38
-C0096,Dashboard data load,Scheduled load,system,False,2026-10-20T14:00,2026-10-20T14:07
-C0096,Dashboard data load,Spot-check load,analyst_3,True,2026-10-20T17:58,2026-10-20T18:09
-C0097,Dashboard data load,Scheduled load,system,False,2026-10-22T11:00,2026-10-22T11:04
-C0097,Dashboard data load,Spot-check load,analyst_3,True,2026-10-22T16:51,2026-10-22T17:00
-C0098,Dashboard data load,Scheduled load,system,False,2026-10-21T11:00,2026-10-21T11:05
-C0098,Dashboard data load,Spot-check load,analyst_3,True,2026-10-21T13:06,2026-10-21T13:17
-C0099,Dashboard data load,Scheduled load,system,False,2026-10-19T09:00,2026-10-19T09:06
-C0099,Dashboard data load,Spot-check load,analyst_3,True,2026-10-19T10:41,2026-10-19T10:47
-C0100,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-29T13:28,2026-10-29T14:15
-C0100,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-29T15:09,2026-10-29T16:15
-C0100,Weekly performance report,QA numbers,senior_1,True,2026-10-29T21:08,2026-10-29T21:46
-C0100,Weekly performance report,Write commentary,senior_1,True,2026-10-29T22:17,2026-10-29T23:13
-C0100,Weekly performance report,Manager review,manager_1,True,2026-10-30T01:29,2026-10-30T01:54
-C0100,Weekly performance report,Send to client,analyst_3,True,2026-10-30T03:16,2026-10-30T03:26
-C0101,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-26T14:14,2026-10-26T14:59
-C0101,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-26T15:32,2026-10-26T17:46
-C0101,Weekly performance report,QA numbers,senior_1,True,2026-10-27T09:03,2026-10-27T09:38
-C0101,Weekly performance report,Write commentary,senior_1,True,2026-10-27T09:49,2026-10-27T10:36
-C0101,Weekly performance report,Manager review,manager_1,True,2026-10-27T20:41,2026-10-27T21:04
-C0101,Weekly performance report,Send to client,analyst_3,True,2026-10-27T21:24,2026-10-27T21:33
-C0102,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-27T12:27,2026-10-27T13:05
-C0102,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-27T13:37,2026-10-27T15:08
-C0102,Weekly performance report,QA numbers,senior_1,True,2026-10-28T14:56,2026-10-28T15:41
-C0102,Weekly performance report,Write commentary,analyst_3,True,2026-10-28T16:59,2026-10-28T17:58
-C0102,Weekly performance report,Manager review,manager_1,True,2026-10-29T12:02,2026-10-29T12:32
-C0102,Weekly performance report,Send to client,analyst_3,True,2026-10-29T14:51,2026-10-29T15:05
-C0103,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-29T18:30,2026-10-29T18:57
-C0103,Ad-hoc data request,Query data,analyst_1,True,2026-10-29T20:13,2026-10-29T21:08
-C0103,Ad-hoc data request,Build chart,analyst_2,True,2026-10-29T21:09,2026-10-29T21:44
-C0103,Ad-hoc data request,Senior review,senior_1,True,2026-10-30T15:31,2026-10-30T15:44
-C0103,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-30T16:15,2026-10-30T16:24
-C0104,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-30T22:22,2026-10-30T22:38
-C0104,Ad-hoc data request,Query data,analyst_3,True,2026-10-31T01:35,2026-10-31T02:50
-C0104,Ad-hoc data request,Build chart,analyst_1,True,2026-10-31T02:51,2026-10-31T03:11
-C0104,Ad-hoc data request,Senior review,senior_1,True,2026-10-31T05:46,2026-10-31T06:00
-C0104,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-31T07:04,2026-10-31T07:10
-C0105,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-27T15:49,2026-10-27T16:17
-C0105,Ad-hoc data request,Query data,analyst_3,True,2026-10-27T17:39,2026-10-27T18:36
-C0105,Ad-hoc data request,Build chart,analyst_1,True,2026-10-27T18:42,2026-10-27T19:12
-C0105,Ad-hoc data request,Senior review,senior_1,True,2026-10-27T21:36,2026-10-27T21:51
-C0105,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-27T21:52,2026-10-27T22:05
-C0106,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-29T18:12,2026-10-29T18:25
-C0106,Ad-hoc data request,Query data,analyst_3,True,2026-10-29T22:44,2026-10-29T23:37
-C0106,Ad-hoc data request,Build chart,analyst_1,True,2026-10-30T01:21,2026-10-30T01:48
-C0106,Ad-hoc data request,Senior review,senior_1,True,2026-10-30T04:48,2026-10-30T05:06
-C0106,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-30T05:42,2026-10-30T05:49
-C0107,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-27T13:53,2026-10-27T14:01
-C0107,Ad-hoc data request,Query data,analyst_2,True,2026-10-27T17:17,2026-10-27T18:13
-C0107,Ad-hoc data request,Build chart,analyst_3,True,2026-10-27T18:54,2026-10-27T19:32
-C0107,Ad-hoc data request,Senior review,senior_1,True,2026-10-28T01:03,2026-10-28T01:16
-C0107,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-28T02:31,2026-10-28T02:39
-C0108,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-28T02:06,2026-10-28T02:30
-C0108,Ad-hoc data request,Query data,analyst_2,True,2026-10-28T02:44,2026-10-28T03:16
-C0108,Ad-hoc data request,Build chart,analyst_3,True,2026-10-28T03:37,2026-10-28T04:06
-C0108,Ad-hoc data request,Senior review,senior_1,True,2026-10-28T20:12,2026-10-28T20:26
-C0108,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-28T20:28,2026-10-28T20:38
-C0109,Dashboard data load,Scheduled load,system,False,2026-10-28T10:00,2026-10-28T10:06
-C0109,Dashboard data load,Spot-check load,analyst_3,True,2026-10-28T10:42,2026-10-28T10:54
-C0110,Dashboard data load,Scheduled load,system,False,2026-10-30T11:00,2026-10-30T11:04
-C0110,Dashboard data load,Spot-check load,analyst_3,True,2026-10-30T13:59,2026-10-30T14:12
-C0111,Dashboard data load,Scheduled load,system,False,2026-10-27T11:00,2026-10-27T11:03
-C0111,Dashboard data load,Spot-check load,analyst_3,True,2026-10-27T11:50,2026-10-27T12:00
-C0112,Dashboard data load,Scheduled load,system,False,2026-10-28T13:00,2026-10-28T13:05
-C0112,Dashboard data load,Spot-check load,analyst_3,True,2026-10-28T14:43,2026-10-28T14:51
-C0113,Dashboard data load,Scheduled load,system,False,2026-10-26T09:00,2026-10-26T09:04
-C0113,Dashboard data load,Spot-check load,analyst_3,True,2026-10-26T15:12,2026-10-26T15:23
-C0114,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-02T14:46,2026-11-02T15:41
-C0114,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-02T15:47,2026-11-02T17:39
-C0114,Weekly performance report,QA numbers,senior_1,True,2026-11-02T20:11,2026-11-02T20:55
-C0114,Weekly performance report,Write commentary,senior_1,True,2026-11-02T23:49,2026-11-03T01:04
-C0114,Weekly performance report,Manager review,manager_1,True,2026-11-03T12:55,2026-11-03T13:14
-C0114,Weekly performance report,Send to client,analyst_3,True,2026-11-03T13:49,2026-11-03T14:01
-C0115,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-05T11:07,2026-11-05T11:40
-C0115,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-05T12:45,2026-11-05T14:11
-C0115,Weekly performance report,QA numbers,senior_1,True,2026-11-06T00:00,2026-11-06T00:53
-C0115,Weekly performance report,Write commentary,analyst_3,True,2026-11-06T01:39,2026-11-06T02:48
-C0115,Weekly performance report,Manager review,manager_1,True,2026-11-06T15:05,2026-11-06T15:26
-C0115,Weekly performance report,Send to client,analyst_3,True,2026-11-06T15:30,2026-11-06T15:42
-C0116,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-02T09:24,2026-11-02T10:03
-C0116,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-02T12:59,2026-11-02T14:42
-C0116,Weekly performance report,QA numbers,senior_1,True,2026-11-02T15:02,2026-11-02T16:01
-C0116,Weekly performance report,Write commentary,analyst_3,True,2026-11-02T19:19,2026-11-02T20:14
-C0116,Weekly performance report,Manager review,manager_1,True,2026-11-03T01:06,2026-11-03T01:28
-C0116,Weekly performance report,Send to client,analyst_3,True,2026-11-03T03:27,2026-11-03T03:40
-C0117,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-02T12:05,2026-11-02T12:25
-C0117,Ad-hoc data request,Query data,analyst_2,True,2026-11-02T12:34,2026-11-02T13:19
-C0117,Ad-hoc data request,Build chart,analyst_2,True,2026-11-02T13:21,2026-11-02T14:00
-C0117,Ad-hoc data request,Senior review,senior_1,True,2026-11-02T14:05,2026-11-02T14:23
-C0117,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-02T15:06,2026-11-02T15:22
-C0118,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-04T00:20,2026-11-04T00:35
-C0118,Ad-hoc data request,Query data,analyst_1,True,2026-11-04T04:06,2026-11-04T05:07
-C0118,Ad-hoc data request,Build chart,analyst_2,True,2026-11-04T06:29,2026-11-04T06:45
-C0118,Ad-hoc data request,Senior review,senior_1,True,2026-11-04T09:03,2026-11-04T09:19
-C0118,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-04T09:20,2026-11-04T09:31
-C0119,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-04T16:16,2026-11-04T16:40
-C0119,Ad-hoc data request,Query data,analyst_1,True,2026-11-04T18:38,2026-11-04T19:26
-C0119,Ad-hoc data request,Build chart,analyst_2,True,2026-11-04T20:36,2026-11-04T21:08
-C0119,Ad-hoc data request,Senior review,senior_1,True,2026-11-05T04:21,2026-11-05T04:36
-C0119,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-05T04:43,2026-11-05T04:55
-C0120,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-03T13:27,2026-11-03T13:48
-C0120,Ad-hoc data request,Query data,analyst_2,True,2026-11-03T14:06,2026-11-03T15:20
-C0120,Ad-hoc data request,Build chart,analyst_1,True,2026-11-03T15:26,2026-11-03T16:03
-C0120,Ad-hoc data request,Senior review,senior_1,True,2026-11-03T20:11,2026-11-03T20:27
-C0120,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-03T21:57,2026-11-03T22:09
-C0121,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-03T10:16,2026-11-03T10:29
-C0121,Ad-hoc data request,Query data,analyst_1,True,2026-11-03T10:43,2026-11-03T11:58
-C0121,Ad-hoc data request,Build chart,analyst_3,True,2026-11-03T12:19,2026-11-03T12:49
-C0121,Ad-hoc data request,Senior review,senior_1,True,2026-11-04T06:18,2026-11-04T06:34
-C0121,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-04T08:03,2026-11-04T08:12
-C0122,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-03T15:46,2026-11-03T16:08
-C0122,Ad-hoc data request,Query data,analyst_3,True,2026-11-03T18:19,2026-11-03T19:18
-C0122,Ad-hoc data request,Build chart,analyst_2,True,2026-11-03T19:20,2026-11-03T19:45
-C0122,Ad-hoc data request,Senior review,senior_1,True,2026-11-04T11:16,2026-11-04T11:29
-C0122,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-04T11:50,2026-11-04T11:59
-C0123,Dashboard data load,Scheduled load,system,False,2026-11-05T11:00,2026-11-05T11:04
-C0123,Dashboard data load,Spot-check load,analyst_3,True,2026-11-05T13:10,2026-11-05T13:17
-C0124,Dashboard data load,Scheduled load,system,False,2026-11-06T08:00,2026-11-06T08:06
-C0124,Dashboard data load,Spot-check load,analyst_3,True,2026-11-06T09:52,2026-11-06T09:59
-C0125,Dashboard data load,Scheduled load,system,False,2026-11-03T12:00,2026-11-03T12:04
-C0125,Dashboard data load,Spot-check load,analyst_3,True,2026-11-03T13:15,2026-11-03T13:25
-C0126,Dashboard data load,Scheduled load,system,False,2026-11-05T12:00,2026-11-05T12:06
-C0126,Dashboard data load,Spot-check load,analyst_3,True,2026-11-05T12:16,2026-11-05T12:30
-C0127,Dashboard data load,Scheduled load,system,False,2026-11-02T09:00,2026-11-02T09:04
-C0127,Dashboard data load,Spot-check load,analyst_3,True,2026-11-02T14:34,2026-11-02T14:41
-C0128,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-13T15:03,2026-11-13T15:27
-C0128,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-13T15:33,2026-11-13T17:23
-C0128,Weekly performance report,QA numbers,senior_1,True,2026-11-13T23:26,2026-11-14T00:08
-C0128,Weekly performance report,Write commentary,senior_1,True,2026-11-14T04:09,2026-11-14T05:13
-C0128,Weekly performance report,Manager review,manager_1,True,2026-11-14T06:22,2026-11-14T06:46
-C0128,Weekly performance report,Send to client,analyst_3,True,2026-11-14T08:19,2026-11-14T08:27
-C0129,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-09T16:02,2026-11-09T16:47
-C0129,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-09T17:35,2026-11-09T19:18
-C0129,Weekly performance report,QA numbers,senior_1,True,2026-11-09T23:21,2026-11-10T00:09
-C0129,Weekly performance report,Write commentary,analyst_3,True,2026-11-10T06:22,2026-11-10T07:24
-C0129,Weekly performance report,Manager review,manager_1,True,2026-11-10T10:25,2026-11-10T10:49
-C0129,Weekly performance report,Send to client,analyst_3,True,2026-11-10T10:51,2026-11-10T10:59
-C0130,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-09T12:24,2026-11-09T12:58
-C0130,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-09T13:21,2026-11-09T14:28
-C0130,Weekly performance report,QA numbers,senior_1,True,2026-11-09T22:40,2026-11-09T23:43
-C0130,Weekly performance report,Write commentary,analyst_3,True,2026-11-10T00:40,2026-11-10T01:50
-C0130,Weekly performance report,Manager review,manager_1,True,2026-11-10T17:56,2026-11-10T18:09
-C0130,Weekly performance report,Send to client,analyst_3,True,2026-11-10T19:20,2026-11-10T19:31
-C0131,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-11T09:11,2026-11-11T09:34
-C0131,Ad-hoc data request,Query data,analyst_1,True,2026-11-11T11:27,2026-11-11T12:20
-C0131,Ad-hoc data request,Build chart,analyst_3,True,2026-11-11T12:56,2026-11-11T13:30
-C0131,Ad-hoc data request,Senior review,senior_1,True,2026-11-11T23:37,2026-11-11T23:56
-C0131,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-12T00:01,2026-11-12T00:08
-C0132,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-11T12:52,2026-11-11T13:09
-C0132,Ad-hoc data request,Query data,analyst_1,True,2026-11-11T14:34,2026-11-11T15:26
-C0132,Ad-hoc data request,Build chart,analyst_3,True,2026-11-11T15:39,2026-11-11T16:07
-C0132,Ad-hoc data request,Senior review,senior_1,True,2026-11-11T17:07,2026-11-11T17:20
-C0132,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-11T18:21,2026-11-11T18:30
-C0133,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-12T19:51,2026-11-12T20:20
-C0133,Ad-hoc data request,Query data,analyst_3,True,2026-11-12T20:47,2026-11-12T21:38
-C0133,Ad-hoc data request,Build chart,analyst_2,True,2026-11-12T21:40,2026-11-12T22:12
-C0133,Ad-hoc data request,Senior review,senior_1,True,2026-11-13T01:27,2026-11-13T01:37
-C0133,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-13T01:48,2026-11-13T01:56
-C0134,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-09T16:46,2026-11-09T17:11
-C0134,Ad-hoc data request,Query data,analyst_2,True,2026-11-09T21:42,2026-11-09T22:43
-C0134,Ad-hoc data request,Build chart,analyst_3,True,2026-11-09T22:58,2026-11-09T23:27
-C0134,Ad-hoc data request,Senior review,senior_1,True,2026-11-10T00:20,2026-11-10T00:37
-C0134,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-10T00:55,2026-11-10T01:06
-C0135,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-11T13:08,2026-11-11T13:36
-C0135,Ad-hoc data request,Query data,analyst_1,True,2026-11-11T16:00,2026-11-11T17:27
-C0135,Ad-hoc data request,Build chart,analyst_1,True,2026-11-11T18:00,2026-11-11T18:29
-C0135,Ad-hoc data request,Senior review,senior_1,True,2026-11-11T23:33,2026-11-11T23:46
-C0135,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-12T00:05,2026-11-12T00:17
-C0136,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-13T22:04,2026-11-13T22:40
-C0136,Ad-hoc data request,Query data,analyst_1,True,2026-11-13T23:48,2026-11-14T00:41
-C0136,Ad-hoc data request,Build chart,analyst_1,True,2026-11-14T01:13,2026-11-14T01:35
-C0136,Ad-hoc data request,Senior review,senior_1,True,2026-11-16T19:56,2026-11-16T19:59
-C0136,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-16T20:45,2026-11-16T20:58
-C0137,Monthly survey refresh,Download survey export,analyst_2,True,2026-11-11T14:09,2026-11-11T14:26
-C0137,Monthly survey refresh,Validate and flag errors,analyst_2,True,2026-11-11T14:32,2026-11-11T17:33
-C0137,Monthly survey refresh,Draft insights,senior_1,True,2026-11-12T19:41,2026-11-12T21:39
-C0137,Monthly survey refresh,Build deck charts,designer_1,True,2026-11-13T15:36,2026-11-13T18:37
-C0137,Monthly survey refresh,Manager review,manager_1,True,2026-11-14T05:44,2026-11-14T06:20
-C0138,Dashboard data load,Scheduled load,system,False,2026-11-09T08:00,2026-11-09T08:04
-C0138,Dashboard data load,Spot-check load,analyst_3,True,2026-11-09T12:33,2026-11-09T12:46
-C0139,Dashboard data load,Scheduled load,system,False,2026-11-11T12:00,2026-11-11T12:04
-C0139,Dashboard data load,Spot-check load,analyst_3,True,2026-11-11T12:29,2026-11-11T12:39
-C0140,Dashboard data load,Scheduled load,system,False,2026-11-13T12:00,2026-11-13T12:04
-C0140,Dashboard data load,Spot-check load,analyst_3,True,2026-11-13T12:55,2026-11-13T13:07
-C0141,Dashboard data load,Scheduled load,system,False,2026-11-12T08:00,2026-11-12T08:06
-C0141,Dashboard data load,Spot-check load,analyst_3,True,2026-11-12T10:33,2026-11-12T10:43
-C0142,Dashboard data load,Scheduled load,system,False,2026-11-10T14:00,2026-11-10T14:06
-C0142,Dashboard data load,Spot-check load,analyst_3,True,2026-11-10T14:34,2026-11-10T14:42
-C0143,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-20T15:14,2026-11-20T16:15
-C0143,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-20T16:20,2026-11-20T18:18
-C0143,Weekly performance report,QA numbers,senior_1,True,2026-11-21T07:34,2026-11-21T08:12
-C0143,Weekly performance report,Write commentary,analyst_3,True,2026-11-21T09:15,2026-11-21T10:06
-C0143,Weekly performance report,Manager review,manager_1,True,2026-11-21T15:28,2026-11-21T15:55
-C0143,Weekly performance report,Send to client,analyst_3,True,2026-11-21T16:25,2026-11-21T16:34
-C0144,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-16T09:18,2026-11-16T10:22
-C0144,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-16T11:30,2026-11-16T13:32
-C0144,Weekly performance report,QA numbers,senior_1,True,2026-11-17T00:09,2026-11-17T01:07
-C0144,Weekly performance report,Write commentary,analyst_3,True,2026-11-17T02:08,2026-11-17T02:44
-C0144,Weekly performance report,Manager review,manager_1,True,2026-11-17T07:24,2026-11-17T07:41
-C0144,Weekly performance report,Send to client,analyst_3,True,2026-11-17T08:15,2026-11-17T08:24
-C0145,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-19T11:02,2026-11-19T11:44
-C0145,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-19T12:39,2026-11-19T14:18
-C0145,Weekly performance report,QA numbers,senior_1,True,2026-11-19T16:05,2026-11-19T16:39
-C0145,Weekly performance report,Write commentary,analyst_3,True,2026-11-19T18:54,2026-11-19T20:03
-C0145,Weekly performance report,Manager review,manager_1,True,2026-11-19T20:32,2026-11-19T20:44
-C0145,Weekly performance report,Send to client,analyst_3,True,2026-11-19T22:04,2026-11-19T22:18
-C0146,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-16T12:39,2026-11-16T12:56
-C0146,Ad-hoc data request,Query data,analyst_2,True,2026-11-16T15:18,2026-11-16T16:27
-C0146,Ad-hoc data request,Build chart,analyst_1,True,2026-11-16T16:34,2026-11-16T17:04
-C0146,Ad-hoc data request,Senior review,senior_1,True,2026-11-16T22:35,2026-11-16T22:49
-C0146,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-16T22:50,2026-11-16T23:02
-C0147,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-19T20:51,2026-11-19T21:14
-C0147,Ad-hoc data request,Query data,analyst_2,True,2026-11-19T21:25,2026-11-19T22:19
-C0147,Ad-hoc data request,Build chart,analyst_2,True,2026-11-20T00:23,2026-11-20T00:52
-C0147,Ad-hoc data request,Senior review,senior_1,True,2026-11-20T04:02,2026-11-20T04:15
-C0147,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-20T04:45,2026-11-20T05:00
-C0148,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-19T10:00,2026-11-19T10:23
-C0148,Ad-hoc data request,Query data,analyst_1,True,2026-11-19T12:25,2026-11-19T13:29
-C0148,Ad-hoc data request,Build chart,analyst_3,True,2026-11-19T13:58,2026-11-19T14:26
-C0148,Ad-hoc data request,Senior review,senior_1,True,2026-11-19T14:28,2026-11-19T14:41
-C0148,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-19T14:57,2026-11-19T15:04
-C0149,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-17T14:20,2026-11-17T14:27
-C0149,Ad-hoc data request,Query data,analyst_2,True,2026-11-17T17:15,2026-11-17T18:03
-C0149,Ad-hoc data request,Build chart,analyst_2,True,2026-11-17T18:51,2026-11-17T19:27
-C0149,Ad-hoc data request,Senior review,senior_1,True,2026-11-17T22:32,2026-11-17T22:47
-C0149,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-18T00:21,2026-11-18T00:30
-C0150,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-20T13:28,2026-11-20T13:52
-C0150,Ad-hoc data request,Query data,analyst_1,True,2026-11-20T15:30,2026-11-20T16:39
-C0150,Ad-hoc data request,Build chart,analyst_1,True,2026-11-20T16:42,2026-11-20T17:10
-C0150,Ad-hoc data request,Senior review,senior_1,True,2026-11-20T18:31,2026-11-20T18:48
-C0150,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-20T19:07,2026-11-20T19:20
-C0151,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-17T17:51,2026-11-17T18:12
-C0151,Ad-hoc data request,Query data,analyst_2,True,2026-11-17T19:33,2026-11-17T20:28
-C0151,Ad-hoc data request,Build chart,analyst_3,True,2026-11-17T20:31,2026-11-17T20:54
-C0151,Ad-hoc data request,Senior review,senior_1,True,2026-11-18T12:21,2026-11-18T12:37
-C0151,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-18T12:49,2026-11-18T12:57
-C0152,Dashboard data load,Scheduled load,system,False,2026-11-20T13:00,2026-11-20T13:03
-C0152,Dashboard data load,Spot-check load,analyst_3,True,2026-11-20T14:23,2026-11-20T14:35
-C0153,Dashboard data load,Scheduled load,system,False,2026-11-19T13:00,2026-11-19T13:06
-C0153,Dashboard data load,Spot-check load,analyst_3,True,2026-11-19T13:53,2026-11-19T14:03
-C0154,Dashboard data load,Scheduled load,system,False,2026-11-18T13:00,2026-11-18T13:04
-C0154,Dashboard data load,Spot-check load,analyst_3,True,2026-11-18T17:56,2026-11-18T18:07
-C0155,Dashboard data load,Scheduled load,system,False,2026-11-19T09:00,2026-11-19T09:04
-C0155,Dashboard data load,Spot-check load,analyst_3,True,2026-11-19T11:32,2026-11-19T11:39
-C0156,Dashboard data load,Scheduled load,system,False,2026-11-20T11:00,2026-11-20T11:04
-C0156,Dashboard data load,Spot-check load,analyst_3,True,2026-11-20T15:16,2026-11-20T15:27
-C0157,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-27T14:09,2026-11-27T15:05
-C0157,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-27T15:29,2026-11-27T16:58
-C0157,Weekly performance report,QA numbers,senior_1,True,2026-11-27T23:41,2026-11-27T23:56
-C0157,Weekly performance report,Write commentary,senior_1,True,2026-11-28T03:13,2026-11-28T04:26
-C0157,Weekly performance report,Manager review,manager_1,True,2026-11-28T08:41,2026-11-28T09:10
-C0157,Weekly performance report,Send to client,analyst_3,True,2026-11-28T09:17,2026-11-28T09:33
-C0158,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-27T11:17,2026-11-27T12:18
-C0158,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-27T12:21,2026-11-27T13:35
-C0158,Weekly performance report,QA numbers,senior_1,True,2026-11-27T22:57,2026-11-27T23:51
-C0158,Weekly performance report,Write commentary,senior_1,True,2026-11-28T00:26,2026-11-28T00:48
-C0158,Weekly performance report,Manager review,manager_1,True,2026-11-28T03:39,2026-11-28T04:05
-C0158,Weekly performance report,Send to client,analyst_3,True,2026-11-28T04:22,2026-11-28T04:30
-C0159,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-25T11:04,2026-11-25T12:09
-C0159,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-25T13:11,2026-11-25T14:48
-C0159,Weekly performance report,QA numbers,senior_1,True,2026-11-26T08:04,2026-11-26T08:38
-C0159,Weekly performance report,Write commentary,senior_1,True,2026-11-26T10:13,2026-11-26T11:10
-C0159,Weekly performance report,Manager review,manager_1,True,2026-11-26T22:39,2026-11-26T22:53
-C0159,Weekly performance report,Send to client,analyst_3,True,2026-11-26T23:15,2026-11-26T23:20
-C0160,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-25T19:11,2026-11-25T19:32
-C0160,Ad-hoc data request,Query data,analyst_1,True,2026-11-25T20:22,2026-11-25T21:39
-C0160,Ad-hoc data request,Build chart,analyst_2,True,2026-11-25T23:05,2026-11-25T23:25
-C0160,Ad-hoc data request,Senior review,senior_1,True,2026-11-26T16:46,2026-11-26T17:01
-C0160,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-26T18:30,2026-11-26T18:45
-C0161,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-23T19:16,2026-11-23T19:44
-C0161,Ad-hoc data request,Query data,analyst_2,True,2026-11-24T01:09,2026-11-24T02:19
-C0161,Ad-hoc data request,Build chart,analyst_1,True,2026-11-24T02:30,2026-11-24T02:59
-C0161,Ad-hoc data request,Senior review,senior_1,True,2026-11-24T03:29,2026-11-24T03:43
-C0161,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-24T03:59,2026-11-24T04:09
-C0162,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-27T12:19,2026-11-27T12:36
-C0162,Ad-hoc data request,Query data,analyst_3,True,2026-11-27T14:58,2026-11-27T15:56
-C0162,Ad-hoc data request,Build chart,analyst_2,True,2026-11-27T16:17,2026-11-27T16:51
-C0162,Ad-hoc data request,Senior review,senior_1,True,2026-11-27T18:03,2026-11-27T18:24
-C0162,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-27T18:26,2026-11-27T18:33
-C0163,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-23T18:11,2026-11-23T18:31
-C0163,Ad-hoc data request,Query data,analyst_3,True,2026-11-23T19:20,2026-11-23T20:10
-C0163,Ad-hoc data request,Build chart,analyst_1,True,2026-11-23T21:40,2026-11-23T21:53
-C0163,Ad-hoc data request,Senior review,senior_1,True,2026-11-24T13:32,2026-11-24T13:47
-C0163,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-24T14:35,2026-11-24T14:45
-C0164,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-27T21:08,2026-11-27T21:27
-C0164,Ad-hoc data request,Query data,analyst_1,True,2026-11-27T21:47,2026-11-27T22:56
-C0164,Ad-hoc data request,Build chart,analyst_1,True,2026-11-27T22:59,2026-11-27T23:27
-C0164,Ad-hoc data request,Senior review,senior_1,True,2026-11-28T03:44,2026-11-28T04:02
-C0164,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-28T04:55,2026-11-28T05:04
-C0165,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-23T09:51,2026-11-23T10:05
-C0165,Ad-hoc data request,Query data,analyst_2,True,2026-11-23T17:30,2026-11-23T18:38
-C0165,Ad-hoc data request,Build chart,analyst_2,True,2026-11-23T18:45,2026-11-23T19:08
-C0165,Ad-hoc data request,Senior review,senior_1,True,2026-11-23T19:16,2026-11-23T19:31
-C0165,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-23T19:53,2026-11-23T20:01
-C0166,Dashboard data load,Scheduled load,system,False,2026-11-24T11:00,2026-11-24T11:05
-C0166,Dashboard data load,Spot-check load,analyst_3,True,2026-11-24T12:53,2026-11-24T13:04
-C0167,Dashboard data load,Scheduled load,system,False,2026-11-25T09:00,2026-11-25T09:05
-C0167,Dashboard data load,Spot-check load,analyst_3,True,2026-11-25T11:48,2026-11-25T12:01
-C0168,Dashboard data load,Scheduled load,system,False,2026-11-27T08:00,2026-11-27T08:05
-C0168,Dashboard data load,Spot-check load,analyst_3,True,2026-11-27T10:13,2026-11-27T10:25
-C0169,Dashboard data load,Scheduled load,system,False,2026-11-23T14:00,2026-11-23T14:05
-C0169,Dashboard data load,Spot-check load,analyst_3,True,2026-11-23T15:49,2026-11-23T16:00
-C0170,Dashboard data load,Scheduled load,system,False,2026-11-26T12:00,2026-11-26T12:06
-C0170,Dashboard data load,Spot-check load,analyst_3,True,2026-11-26T12:19,2026-11-26T12:29
+C0001,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-11T16:16,2026-09-11T17:01
+C0001,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-14T09:00,2026-09-14T10:28
+C0001,Weekly performance report,QA numbers,senior_1,True,2026-09-14T11:04,2026-09-14T11:38
+C0001,Weekly performance report,Write commentary,senior_1,True,2026-09-14T13:26,2026-09-14T14:03
+C0001,Weekly performance report,Manager review,manager_1,True,2026-09-15T12:52,2026-09-15T13:17
+C0001,Weekly performance report,Send to client,analyst_3,True,2026-09-15T13:51,2026-09-15T14:03
+C0002,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-10T10:07,2026-09-10T10:51
+C0002,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-10T11:28,2026-09-10T12:52
+C0002,Weekly performance report,QA numbers,senior_1,True,2026-09-10T13:02,2026-09-10T13:42
+C0002,Weekly performance report,Write commentary,analyst_3,True,2026-09-10T17:27,2026-09-10T17:34
+C0002,Weekly performance report,Manager review,manager_1,True,2026-09-11T12:56,2026-09-11T13:16
+C0002,Weekly performance report,Send to client,analyst_3,True,2026-09-11T13:40,2026-09-11T13:47
+C0003,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-08T15:07,2026-09-08T15:47
+C0003,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-08T16:08,2026-09-08T17:34
+C0003,Weekly performance report,QA numbers,senior_1,True,2026-09-09T11:51,2026-09-09T12:22
+C0003,Weekly performance report,Write commentary,senior_1,True,2026-09-10T15:42,2026-09-10T16:34
+C0003,Weekly performance report,Manager review,manager_1,True,2026-09-11T09:29,2026-09-11T09:38
+C0003,Weekly performance report,Send to client,analyst_3,True,2026-09-11T11:24,2026-09-11T11:33
+C0004,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-08T11:52,2026-09-08T12:06
+C0004,Ad-hoc data request,Query data,analyst_1,True,2026-09-08T13:06,2026-09-08T14:30
+C0004,Ad-hoc data request,Build chart,analyst_3,True,2026-09-08T14:59,2026-09-08T15:24
+C0004,Ad-hoc data request,Senior review,senior_1,True,2026-09-08T17:25,2026-09-08T17:31
+C0004,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-09T09:06,2026-09-09T09:15
+C0005,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-10T09:43,2026-09-10T09:50
+C0005,Ad-hoc data request,Query data,analyst_3,True,2026-09-10T10:39,2026-09-10T12:21
+C0005,Ad-hoc data request,Build chart,analyst_1,True,2026-09-10T12:27,2026-09-10T13:00
+C0005,Ad-hoc data request,Senior review,senior_1,True,2026-09-10T17:34,2026-09-10T17:52
+C0005,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-11T09:02,2026-09-11T09:14
+C0006,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-07T12:52,2026-09-07T13:03
+C0006,Ad-hoc data request,Query data,analyst_2,True,2026-09-07T13:12,2026-09-07T13:43
+C0006,Ad-hoc data request,Build chart,analyst_1,True,2026-09-07T14:15,2026-09-07T14:52
+C0006,Ad-hoc data request,Senior review,senior_1,True,2026-09-08T12:06,2026-09-08T12:30
+C0006,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-08T13:06,2026-09-08T13:17
+C0007,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-09T12:09,2026-09-09T12:17
+C0007,Ad-hoc data request,Query data,analyst_2,True,2026-09-09T14:17,2026-09-09T16:16
+C0007,Ad-hoc data request,Build chart,analyst_1,True,2026-09-09T16:29,2026-09-09T17:10
+C0007,Ad-hoc data request,Senior review,senior_1,True,2026-09-11T13:06,2026-09-11T13:22
+C0007,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-11T13:37,2026-09-11T13:46
+C0008,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-11T09:49,2026-09-11T10:05
+C0008,Ad-hoc data request,Query data,analyst_1,True,2026-09-11T10:13,2026-09-11T11:16
+C0008,Ad-hoc data request,Build chart,analyst_1,True,2026-09-11T12:50,2026-09-11T13:24
+C0008,Ad-hoc data request,Senior review,senior_1,True,2026-09-11T16:37,2026-09-11T16:45
+C0008,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-11T17:27,2026-09-11T17:37
+C0009,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-09T13:42,2026-09-09T14:38
+C0009,Ad-hoc data request,Query data,analyst_2,True,2026-09-10T09:00,2026-09-10T09:43
+C0009,Ad-hoc data request,Build chart,analyst_1,True,2026-09-10T09:50,2026-09-10T10:10
+C0009,Ad-hoc data request,Senior review,senior_1,True,2026-09-11T09:51,2026-09-11T10:12
+C0009,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-11T10:16,2026-09-11T10:25
+C0010,Dashboard data load,Scheduled load,system,False,2026-09-09T15:06,2026-09-09T15:11
+C0010,Dashboard data load,Spot-check load,analyst_3,True,2026-09-09T15:50,2026-09-09T16:01
+C0011,Dashboard data load,Scheduled load,system,False,2026-09-11T12:01,2026-09-11T12:06
+C0011,Dashboard data load,Spot-check load,analyst_3,True,2026-09-11T14:08,2026-09-11T14:18
+C0012,Dashboard data load,Scheduled load,system,False,2026-09-08T15:38,2026-09-08T15:43
+C0012,Dashboard data load,Spot-check load,analyst_3,True,2026-09-09T13:04,2026-09-09T13:14
+C0013,Dashboard data load,Scheduled load,system,False,2026-09-09T10:31,2026-09-09T10:36
+C0013,Dashboard data load,Spot-check load,analyst_3,True,2026-09-09T10:59,2026-09-09T11:08
+C0014,Dashboard data load,Scheduled load,system,False,2026-09-10T15:45,2026-09-10T15:50
+C0014,Dashboard data load,Spot-check load,analyst_3,True,2026-09-11T12:13,2026-09-11T12:24
+C0015,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-14T12:59,2026-09-14T13:46
+C0015,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-14T14:05,2026-09-14T15:38
+C0015,Weekly performance report,QA numbers,senior_1,True,2026-09-14T17:04,2026-09-14T17:52
+C0015,Weekly performance report,Write commentary,analyst_3,True,2026-09-15T09:44,2026-09-15T10:03
+C0015,Weekly performance report,Manager review,manager_1,True,2026-09-16T12:45,2026-09-16T13:03
+C0015,Weekly performance report,Send to client,analyst_3,True,2026-09-16T13:36,2026-09-16T13:43
+C0016,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-18T09:54,2026-09-18T10:46
+C0016,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-18T12:14,2026-09-18T13:40
+C0016,Weekly performance report,QA numbers,senior_1,True,2026-09-21T13:10,2026-09-21T13:46
+C0016,Weekly performance report,Write commentary,analyst_3,True,2026-09-21T15:15,2026-09-21T17:15
+C0016,Weekly performance report,Manager review,manager_1,True,2026-09-22T17:09,2026-09-22T17:30
+C0016,Weekly performance report,Send to client,analyst_3,True,2026-09-23T11:57,2026-09-23T12:07
+C0017,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-17T13:41,2026-09-17T14:20
+C0017,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-17T14:42,2026-09-17T16:00
+C0017,Weekly performance report,QA numbers,senior_1,True,2026-09-18T11:03,2026-09-18T11:45
+C0017,Weekly performance report,Write commentary,senior_1,True,2026-09-18T12:49,2026-09-18T13:17
+C0017,Weekly performance report,Manager review,manager_1,True,2026-09-18T16:36,2026-09-18T17:09
+C0017,Weekly performance report,Send to client,analyst_3,True,2026-09-18T17:22,2026-09-18T17:39
+C0018,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-14T09:56,2026-09-14T10:03
+C0018,Ad-hoc data request,Query data,analyst_2,True,2026-09-14T11:59,2026-09-14T12:35
+C0018,Ad-hoc data request,Build chart,analyst_2,True,2026-09-14T13:14,2026-09-14T13:32
+C0018,Ad-hoc data request,Senior review,senior_1,True,2026-09-15T13:24,2026-09-15T14:06
+C0018,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-15T14:20,2026-09-15T14:29
+C0019,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-18T16:42,2026-09-18T17:00
+C0019,Ad-hoc data request,Query data,analyst_1,True,2026-09-21T10:52,2026-09-21T12:33
+C0019,Ad-hoc data request,Build chart,analyst_1,True,2026-09-21T13:47,2026-09-21T14:19
+C0019,Ad-hoc data request,Senior review,senior_1,True,2026-09-21T16:58,2026-09-21T17:05
+C0019,Ad-hoc data request,Deliver answer,analyst_3,True,2026-09-21T17:20,2026-09-21T17:27
+C0020,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-15T12:14,2026-09-15T12:21
+C0020,Ad-hoc data request,Query data,analyst_3,True,2026-09-15T12:32,2026-09-15T13:27
+C0020,Ad-hoc data request,Build chart,analyst_3,True,2026-09-15T16:44,2026-09-15T17:12
+C0020,Ad-hoc data request,Senior review,senior_1,True,2026-09-16T14:51,2026-09-16T15:14
+C0020,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-16T15:20,2026-09-16T15:33
+C0021,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-16T14:13,2026-09-16T14:31
+C0021,Ad-hoc data request,Query data,analyst_1,True,2026-09-16T15:13,2026-09-16T16:13
+C0021,Ad-hoc data request,Build chart,analyst_2,True,2026-09-16T16:19,2026-09-16T16:45
+C0021,Ad-hoc data request,Senior review,senior_1,True,2026-09-18T16:35,2026-09-18T16:50
+C0021,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-18T17:02,2026-09-18T17:16
+C0022,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-21T17:09,2026-09-21T17:34
+C0022,Ad-hoc data request,Query data,analyst_2,True,2026-09-22T10:36,2026-09-22T13:37
+C0022,Ad-hoc data request,Build chart,analyst_2,True,2026-09-22T13:42,2026-09-22T14:05
+C0022,Ad-hoc data request,Senior review,senior_1,True,2026-09-23T15:17,2026-09-23T15:36
+C0022,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-23T15:38,2026-09-23T15:47
+C0023,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-17T12:26,2026-09-17T12:36
+C0023,Ad-hoc data request,Query data,analyst_1,True,2026-09-17T13:08,2026-09-17T13:44
+C0023,Ad-hoc data request,Build chart,analyst_2,True,2026-09-17T14:07,2026-09-17T14:44
+C0023,Ad-hoc data request,Senior review,senior_1,True,2026-09-22T15:09,2026-09-22T15:26
+C0023,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-22T15:47,2026-09-22T16:00
+C0024,Monthly survey refresh,Download survey export,analyst_2,True,2026-09-16T13:42,2026-09-16T14:02
+C0024,Monthly survey refresh,Validate and flag errors,analyst_2,True,2026-09-17T09:00,2026-09-17T12:27
+C0024,Monthly survey refresh,Draft insights,senior_1,True,2026-09-18T10:47,2026-09-18T14:10
+C0024,Monthly survey refresh,Build deck charts,designer_1,True,2026-09-22T13:35,2026-09-22T16:05
+C0024,Monthly survey refresh,Manager review,manager_1,True,2026-09-29T14:40,2026-09-29T15:05
+C0025,Dashboard data load,Scheduled load,system,False,2026-09-16T13:07,2026-09-16T13:12
+C0025,Dashboard data load,Spot-check load,analyst_3,True,2026-09-16T15:22,2026-09-16T15:34
+C0026,Dashboard data load,Scheduled load,system,False,2026-09-17T15:26,2026-09-17T15:31
+C0026,Dashboard data load,Spot-check load,analyst_3,True,2026-09-18T09:16,2026-09-18T09:28
+C0027,Dashboard data load,Scheduled load,system,False,2026-09-16T15:26,2026-09-16T15:31
+C0027,Dashboard data load,Spot-check load,analyst_3,True,2026-09-16T15:49,2026-09-16T16:01
+C0028,Dashboard data load,Scheduled load,system,False,2026-09-14T14:19,2026-09-14T14:24
+C0028,Dashboard data load,Spot-check load,analyst_3,True,2026-09-14T15:16,2026-09-14T15:25
+C0029,Dashboard data load,Scheduled load,system,False,2026-09-17T12:53,2026-09-17T12:58
+C0029,Dashboard data load,Spot-check load,analyst_3,True,2026-09-17T13:52,2026-09-17T14:06
+C0030,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-22T11:41,2026-09-22T12:26
+C0030,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-22T12:36,2026-09-22T14:15
+C0030,Weekly performance report,QA numbers,senior_1,True,2026-09-23T11:15,2026-09-23T12:00
+C0030,Weekly performance report,Write commentary,senior_1,True,2026-09-23T13:24,2026-09-23T14:23
+C0030,Weekly performance report,Manager review,manager_1,True,2026-09-24T13:18,2026-09-24T13:32
+C0030,Weekly performance report,Send to client,analyst_3,True,2026-09-24T15:59,2026-09-24T16:07
+C0031,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-24T13:31,2026-09-24T14:13
+C0031,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-24T15:07,2026-09-24T16:57
+C0031,Weekly performance report,QA numbers,senior_1,True,2026-09-25T11:29,2026-09-25T12:16
+C0031,Weekly performance report,Write commentary,senior_1,True,2026-09-25T13:11,2026-09-25T13:40
+C0031,Weekly performance report,Manager review,manager_1,True,2026-09-28T09:08,2026-09-28T09:25
+C0031,Weekly performance report,Send to client,analyst_3,True,2026-09-28T09:30,2026-09-28T09:37
+C0032,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-24T13:17,2026-09-24T14:10
+C0032,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-24T14:30,2026-09-24T16:08
+C0032,Weekly performance report,QA numbers,senior_1,True,2026-09-25T09:00,2026-09-25T09:43
+C0032,Weekly performance report,Write commentary,analyst_3,True,2026-09-25T10:30,2026-09-25T11:09
+C0032,Weekly performance report,Manager review,manager_1,True,2026-09-25T15:45,2026-09-25T16:10
+C0032,Weekly performance report,Send to client,analyst_3,True,2026-09-25T16:25,2026-09-25T16:35
+C0033,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-24T15:27,2026-09-24T15:36
+C0033,Ad-hoc data request,Query data,analyst_1,True,2026-09-25T09:00,2026-09-25T10:40
+C0033,Ad-hoc data request,Build chart,analyst_1,True,2026-09-25T10:43,2026-09-25T11:07
+C0033,Ad-hoc data request,Senior review,senior_1,True,2026-09-25T12:52,2026-09-25T13:13
+C0033,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-25T13:59,2026-09-25T14:06
+C0034,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-22T11:25,2026-09-22T11:38
+C0034,Ad-hoc data request,Query data,analyst_2,True,2026-09-22T13:49,2026-09-22T14:47
+C0034,Ad-hoc data request,Build chart,analyst_1,True,2026-09-22T15:00,2026-09-22T15:37
+C0034,Ad-hoc data request,Senior review,senior_1,True,2026-09-23T11:23,2026-09-23T11:38
+C0034,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-23T11:54,2026-09-23T12:08
+C0035,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-24T16:20,2026-09-24T16:39
+C0035,Ad-hoc data request,Query data,analyst_3,True,2026-09-25T09:00,2026-09-25T09:50
+C0035,Ad-hoc data request,Build chart,analyst_2,True,2026-09-25T09:55,2026-09-25T10:31
+C0035,Ad-hoc data request,Senior review,senior_1,True,2026-09-25T12:07,2026-09-25T12:20
+C0035,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-25T12:39,2026-09-25T12:50
+C0036,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-22T13:42,2026-09-22T13:49
+C0036,Ad-hoc data request,Query data,analyst_3,True,2026-09-22T14:23,2026-09-22T15:00
+C0036,Ad-hoc data request,Build chart,analyst_1,True,2026-09-22T15:08,2026-09-22T15:47
+C0036,Ad-hoc data request,Senior review,senior_1,True,2026-09-23T10:52,2026-09-23T11:14
+C0036,Ad-hoc data request,Deliver answer,analyst_2,True,2026-09-23T11:44,2026-09-23T11:58
+C0037,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-25T10:48,2026-09-25T11:00
+C0037,Ad-hoc data request,Query data,analyst_3,True,2026-09-25T11:59,2026-09-25T12:43
+C0037,Ad-hoc data request,Build chart,analyst_2,True,2026-09-25T13:28,2026-09-25T13:55
+C0037,Ad-hoc data request,Senior review,senior_1,True,2026-09-28T11:26,2026-09-28T11:37
+C0037,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-28T11:42,2026-09-28T11:53
+C0038,Ad-hoc data request,Clarify request,analyst_3,True,2026-09-23T09:16,2026-09-23T09:26
+C0038,Ad-hoc data request,Query data,analyst_1,True,2026-09-23T10:34,2026-09-23T11:32
+C0038,Ad-hoc data request,Build chart,analyst_1,True,2026-09-23T12:19,2026-09-23T12:35
+C0038,Ad-hoc data request,Senior review,senior_1,True,2026-09-24T14:13,2026-09-24T14:26
+C0038,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-24T14:49,2026-09-24T14:58
+C0039,Dashboard data load,Scheduled load,system,False,2026-09-21T12:04,2026-09-21T12:09
+C0039,Dashboard data load,Spot-check load,analyst_3,True,2026-09-21T14:16,2026-09-21T14:24
+C0040,Dashboard data load,Scheduled load,system,False,2026-09-22T11:30,2026-09-22T11:35
+C0040,Dashboard data load,Spot-check load,analyst_3,True,2026-09-22T15:27,2026-09-22T15:41
+C0041,Dashboard data load,Scheduled load,system,False,2026-09-23T14:21,2026-09-23T14:26
+C0041,Dashboard data load,Spot-check load,analyst_3,True,2026-09-24T11:35,2026-09-24T11:46
+C0042,Dashboard data load,Scheduled load,system,False,2026-09-23T10:36,2026-09-23T10:41
+C0042,Dashboard data load,Spot-check load,analyst_3,True,2026-09-23T11:25,2026-09-23T11:34
+C0043,Dashboard data load,Scheduled load,system,False,2026-09-24T12:15,2026-09-24T12:20
+C0043,Dashboard data load,Spot-check load,analyst_3,True,2026-09-24T12:24,2026-09-24T12:34
+C0044,Weekly performance report,Export data from platforms,analyst_2,True,2026-09-29T10:37,2026-09-29T11:25
+C0044,Weekly performance report,Clean and merge files,analyst_1,True,2026-09-29T12:43,2026-09-29T14:02
+C0044,Weekly performance report,QA numbers,senior_1,True,2026-09-30T15:22,2026-09-30T15:57
+C0044,Weekly performance report,Write commentary,analyst_3,True,2026-10-01T09:00,2026-10-01T10:35
+C0044,Weekly performance report,Manager review,manager_1,True,2026-10-06T15:42,2026-10-06T16:15
+C0044,Weekly performance report,Send to client,analyst_3,True,2026-10-06T16:33,2026-10-06T16:41
+C0045,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-28T14:13,2026-09-28T14:58
+C0045,Weekly performance report,Clean and merge files,analyst_2,True,2026-09-28T15:26,2026-09-28T17:18
+C0045,Weekly performance report,QA numbers,senior_1,True,2026-09-29T13:59,2026-09-29T14:38
+C0045,Weekly performance report,Write commentary,senior_1,True,2026-09-30T14:17,2026-09-30T15:07
+C0045,Weekly performance report,Manager review,manager_1,True,2026-10-01T12:49,2026-10-01T13:12
+C0045,Weekly performance report,Send to client,analyst_3,True,2026-10-01T14:04,2026-10-01T14:15
+C0046,Weekly performance report,Export data from platforms,analyst_1,True,2026-09-30T15:05,2026-09-30T15:48
+C0046,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-01T09:00,2026-10-01T10:31
+C0046,Weekly performance report,QA numbers,senior_1,True,2026-10-01T11:37,2026-10-01T12:12
+C0046,Weekly performance report,Write commentary,analyst_3,True,2026-10-01T12:53,2026-10-01T14:21
+C0046,Weekly performance report,Manager review,manager_1,True,2026-10-05T10:34,2026-10-05T10:46
+C0046,Weekly performance report,Send to client,analyst_3,True,2026-10-05T11:22,2026-10-05T11:30
+C0047,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-01T16:55,2026-10-01T17:05
+C0047,Ad-hoc data request,Query data,analyst_2,True,2026-10-02T09:12,2026-10-02T09:44
+C0047,Ad-hoc data request,Build chart,analyst_2,True,2026-10-02T10:06,2026-10-02T10:27
+C0047,Ad-hoc data request,Senior review,senior_1,True,2026-10-02T10:50,2026-10-02T11:17
+C0047,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-02T11:33,2026-10-02T11:43
+C0048,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-02T12:38,2026-10-02T12:57
+C0048,Ad-hoc data request,Query data,analyst_2,True,2026-10-02T13:57,2026-10-02T15:24
+C0048,Ad-hoc data request,Build chart,analyst_2,True,2026-10-02T15:28,2026-10-02T15:51
+C0048,Ad-hoc data request,Senior review,senior_1,True,2026-10-06T14:16,2026-10-06T14:28
+C0048,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-06T15:08,2026-10-06T15:19
+C0049,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-02T10:25,2026-10-02T10:51
+C0049,Ad-hoc data request,Query data,analyst_1,True,2026-10-02T16:15,2026-10-02T17:07
+C0049,Ad-hoc data request,Build chart,analyst_3,True,2026-10-02T17:30,2026-10-02T17:54
+C0049,Ad-hoc data request,Senior review,senior_1,True,2026-10-06T11:21,2026-10-06T11:28
+C0049,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-06T12:38,2026-10-06T12:45
+C0050,Ad-hoc data request,Clarify request,analyst_1,True,2026-09-28T12:21,2026-09-28T12:34
+C0050,Ad-hoc data request,Query data,analyst_1,True,2026-09-28T13:26,2026-09-28T14:15
+C0050,Ad-hoc data request,Build chart,analyst_1,True,2026-09-28T14:28,2026-09-28T14:58
+C0050,Ad-hoc data request,Senior review,senior_1,True,2026-09-29T10:13,2026-09-29T10:25
+C0050,Ad-hoc data request,Deliver answer,analyst_1,True,2026-09-29T11:47,2026-09-29T12:00
+C0051,Ad-hoc data request,Clarify request,analyst_2,True,2026-09-29T17:23,2026-09-29T17:44
+C0051,Ad-hoc data request,Query data,analyst_1,True,2026-09-30T11:28,2026-09-30T12:11
+C0051,Ad-hoc data request,Build chart,analyst_3,True,2026-09-30T12:41,2026-09-30T13:18
+C0051,Ad-hoc data request,Senior review,senior_1,True,2026-10-01T11:18,2026-10-01T11:35
+C0051,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-01T12:37,2026-10-01T12:48
+C0052,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-01T12:46,2026-10-01T12:58
+C0052,Ad-hoc data request,Query data,analyst_3,True,2026-10-01T14:44,2026-10-01T15:11
+C0052,Ad-hoc data request,Build chart,analyst_3,True,2026-10-01T15:44,2026-10-01T16:21
+C0052,Ad-hoc data request,Senior review,senior_1,True,2026-10-02T12:33,2026-10-02T12:41
+C0052,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-02T13:49,2026-10-02T13:58
+C0053,Dashboard data load,Scheduled load,system,False,2026-09-28T12:45,2026-09-28T12:50
+C0053,Dashboard data load,Spot-check load,analyst_3,True,2026-09-28T16:05,2026-09-28T16:14
+C0054,Dashboard data load,Scheduled load,system,False,2026-09-29T10:31,2026-09-29T10:36
+C0054,Dashboard data load,Spot-check load,analyst_3,True,2026-09-29T13:43,2026-09-29T13:57
+C0055,Dashboard data load,Scheduled load,system,False,2026-09-28T13:15,2026-09-28T13:20
+C0055,Dashboard data load,Spot-check load,analyst_3,True,2026-09-28T14:47,2026-09-28T14:57
+C0056,Dashboard data load,Scheduled load,system,False,2026-10-02T15:39,2026-10-02T15:44
+C0056,Dashboard data load,Spot-check load,analyst_3,True,2026-10-02T16:16,2026-10-02T16:25
+C0057,Dashboard data load,Scheduled load,system,False,2026-09-30T13:10,2026-09-30T13:15
+C0057,Dashboard data load,Spot-check load,analyst_3,True,2026-09-30T13:51,2026-09-30T13:59
+C0058,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-09T10:05,2026-10-09T10:55
+C0058,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-09T11:53,2026-10-09T13:04
+C0058,Weekly performance report,QA numbers,senior_1,True,2026-10-12T09:55,2026-10-12T10:21
+C0058,Weekly performance report,Write commentary,analyst_3,True,2026-10-12T13:47,2026-10-12T16:41
+C0058,Weekly performance report,Manager review,manager_1,True,2026-10-12T17:25,2026-10-12T17:49
+C0058,Weekly performance report,Send to client,analyst_3,True,2026-10-13T09:07,2026-10-13T09:17
+C0059,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-05T12:12,2026-10-05T12:55
+C0059,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-05T12:59,2026-10-05T14:44
+C0059,Weekly performance report,QA numbers,senior_1,True,2026-10-05T15:41,2026-10-05T16:16
+C0059,Weekly performance report,Write commentary,senior_1,True,2026-10-05T16:16,2026-10-05T16:53
+C0059,Weekly performance report,Manager review,manager_1,True,2026-10-06T11:53,2026-10-06T12:08
+C0059,Weekly performance report,Send to client,analyst_3,True,2026-10-06T15:41,2026-10-06T15:53
+C0060,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-07T11:16,2026-10-07T12:06
+C0060,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-07T13:27,2026-10-07T14:51
+C0060,Weekly performance report,QA numbers,senior_1,True,2026-10-07T15:06,2026-10-07T15:39
+C0060,Weekly performance report,Write commentary,senior_1,True,2026-10-08T09:19,2026-10-08T11:17
+C0060,Weekly performance report,Manager review,manager_1,True,2026-10-08T16:15,2026-10-08T16:27
+C0060,Weekly performance report,Send to client,analyst_3,True,2026-10-08T16:56,2026-10-08T17:04
+C0061,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-09T16:23,2026-10-09T16:35
+C0061,Ad-hoc data request,Query data,analyst_3,True,2026-10-12T09:43,2026-10-12T10:34
+C0061,Ad-hoc data request,Build chart,analyst_2,True,2026-10-12T11:08,2026-10-12T11:45
+C0061,Ad-hoc data request,Senior review,senior_1,True,2026-10-12T15:33,2026-10-12T15:42
+C0061,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-12T16:11,2026-10-12T16:21
+C0062,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-09T12:32,2026-10-09T12:55
+C0062,Ad-hoc data request,Query data,analyst_1,True,2026-10-09T13:01,2026-10-09T15:04
+C0062,Ad-hoc data request,Build chart,analyst_2,True,2026-10-09T15:47,2026-10-09T16:06
+C0062,Ad-hoc data request,Senior review,senior_1,True,2026-10-12T11:17,2026-10-12T11:37
+C0062,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-12T12:21,2026-10-12T12:31
+C0063,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-09T13:02,2026-10-09T13:11
+C0063,Ad-hoc data request,Query data,analyst_3,True,2026-10-09T13:14,2026-10-09T13:55
+C0063,Ad-hoc data request,Build chart,analyst_2,True,2026-10-09T14:31,2026-10-09T15:00
+C0063,Ad-hoc data request,Senior review,senior_1,True,2026-10-12T15:03,2026-10-12T15:19
+C0063,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-12T16:13,2026-10-12T16:23
+C0064,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-09T10:25,2026-10-09T10:37
+C0064,Ad-hoc data request,Query data,analyst_1,True,2026-10-09T12:02,2026-10-09T13:21
+C0064,Ad-hoc data request,Build chart,analyst_3,True,2026-10-09T14:11,2026-10-09T14:53
+C0064,Ad-hoc data request,Senior review,senior_1,True,2026-10-09T15:22,2026-10-09T15:46
+C0064,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-09T16:19,2026-10-09T16:27
+C0065,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-08T11:30,2026-10-08T11:39
+C0065,Ad-hoc data request,Query data,analyst_2,True,2026-10-08T12:09,2026-10-08T13:15
+C0065,Ad-hoc data request,Build chart,analyst_3,True,2026-10-08T13:22,2026-10-08T13:58
+C0065,Ad-hoc data request,Senior review,senior_1,True,2026-10-08T15:53,2026-10-08T16:02
+C0065,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-08T16:51,2026-10-08T17:01
+C0066,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-08T13:20,2026-10-08T13:32
+C0066,Ad-hoc data request,Query data,analyst_2,True,2026-10-08T14:04,2026-10-08T14:47
+C0066,Ad-hoc data request,Build chart,analyst_2,True,2026-10-08T14:57,2026-10-08T15:29
+C0066,Ad-hoc data request,Senior review,senior_1,True,2026-10-09T09:52,2026-10-09T09:57
+C0066,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-09T10:23,2026-10-09T10:34
+C0067,Dashboard data load,Scheduled load,system,False,2026-10-05T12:57,2026-10-05T13:02
+C0067,Dashboard data load,Spot-check load,analyst_3,True,2026-10-05T13:06,2026-10-05T13:14
+C0068,Dashboard data load,Scheduled load,system,False,2026-10-08T12:04,2026-10-08T12:09
+C0068,Dashboard data load,Spot-check load,analyst_3,True,2026-10-08T12:46,2026-10-08T12:55
+C0069,Dashboard data load,Scheduled load,system,False,2026-10-09T12:21,2026-10-09T12:27
+C0069,Dashboard data load,Spot-check load,analyst_3,True,2026-10-09T13:03,2026-10-09T13:14
+C0070,Dashboard data load,Scheduled load,system,False,2026-10-06T10:38,2026-10-06T10:43
+C0070,Dashboard data load,Spot-check load,analyst_3,True,2026-10-06T13:59,2026-10-06T14:08
+C0071,Dashboard data load,Scheduled load,system,False,2026-10-09T13:15,2026-10-09T13:20
+C0071,Dashboard data load,Spot-check load,analyst_3,True,2026-10-09T15:46,2026-10-09T15:53
+C0072,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-16T14:33,2026-10-16T15:13
+C0072,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-16T15:22,2026-10-16T16:56
+C0072,Weekly performance report,QA numbers,senior_1,True,2026-10-19T09:09,2026-10-19T09:57
+C0072,Weekly performance report,Write commentary,analyst_3,True,2026-10-19T11:37,2026-10-19T12:11
+C0072,Weekly performance report,Manager review,manager_1,True,2026-10-20T16:07,2026-10-20T16:19
+C0072,Weekly performance report,Send to client,analyst_3,True,2026-10-20T16:34,2026-10-20T16:50
+C0073,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-14T15:10,2026-10-14T15:49
+C0073,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-15T09:00,2026-10-15T10:35
+C0073,Weekly performance report,QA numbers,senior_1,True,2026-10-15T11:52,2026-10-15T12:25
+C0073,Weekly performance report,Write commentary,senior_1,True,2026-10-15T13:28,2026-10-15T14:47
+C0073,Weekly performance report,Manager review,manager_1,True,2026-10-15T17:44,2026-10-15T17:59
+C0073,Weekly performance report,Send to client,analyst_3,True,2026-10-16T10:26,2026-10-16T10:39
+C0074,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-16T13:00,2026-10-16T13:42
+C0074,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-16T14:06,2026-10-16T15:33
+C0074,Weekly performance report,QA numbers,senior_1,True,2026-10-19T09:00,2026-10-19T09:40
+C0074,Weekly performance report,Write commentary,analyst_3,True,2026-10-19T10:18,2026-10-19T10:43
+C0074,Weekly performance report,Manager review,manager_1,True,2026-10-19T17:08,2026-10-19T17:27
+C0074,Weekly performance report,Send to client,analyst_3,True,2026-10-20T10:41,2026-10-20T10:50
+C0075,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-13T16:23,2026-10-13T16:57
+C0075,Ad-hoc data request,Query data,analyst_1,True,2026-10-14T09:00,2026-10-14T10:00
+C0075,Ad-hoc data request,Build chart,analyst_2,True,2026-10-14T10:24,2026-10-14T11:00
+C0075,Ad-hoc data request,Senior review,senior_1,True,2026-10-14T12:28,2026-10-14T12:40
+C0075,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-14T13:05,2026-10-14T13:15
+C0076,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-14T13:24,2026-10-14T13:36
+C0076,Ad-hoc data request,Query data,analyst_3,True,2026-10-14T16:51,2026-10-14T17:22
+C0076,Ad-hoc data request,Build chart,analyst_3,True,2026-10-14T17:32,2026-10-14T18:00
+C0076,Ad-hoc data request,Senior review,senior_1,True,2026-10-16T12:18,2026-10-16T12:29
+C0076,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-16T13:38,2026-10-16T13:46
+C0077,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-14T16:31,2026-10-14T16:58
+C0077,Ad-hoc data request,Query data,analyst_3,True,2026-10-15T09:00,2026-10-15T09:46
+C0077,Ad-hoc data request,Build chart,analyst_3,True,2026-10-15T09:58,2026-10-15T10:18
+C0077,Ad-hoc data request,Senior review,senior_1,True,2026-10-15T11:41,2026-10-15T11:53
+C0077,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-15T11:56,2026-10-15T12:04
+C0078,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-12T10:35,2026-10-12T10:56
+C0078,Ad-hoc data request,Query data,analyst_1,True,2026-10-12T11:47,2026-10-12T12:29
+C0078,Ad-hoc data request,Build chart,analyst_2,True,2026-10-12T13:19,2026-10-12T13:38
+C0078,Ad-hoc data request,Senior review,senior_1,True,2026-10-14T10:34,2026-10-14T10:54
+C0078,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-14T10:59,2026-10-14T11:10
+C0079,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-12T13:40,2026-10-12T13:53
+C0079,Ad-hoc data request,Query data,analyst_1,True,2026-10-12T15:22,2026-10-12T16:16
+C0079,Ad-hoc data request,Build chart,analyst_2,True,2026-10-12T16:20,2026-10-12T17:09
+C0079,Ad-hoc data request,Senior review,senior_1,True,2026-10-13T15:49,2026-10-13T16:02
+C0079,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-13T16:16,2026-10-13T16:26
+C0080,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-16T16:09,2026-10-16T16:23
+C0080,Ad-hoc data request,Query data,analyst_2,True,2026-10-19T11:24,2026-10-19T11:56
+C0080,Ad-hoc data request,Build chart,analyst_3,True,2026-10-19T12:36,2026-10-19T12:55
+C0080,Ad-hoc data request,Senior review,senior_1,True,2026-10-19T16:31,2026-10-19T16:49
+C0080,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-19T16:53,2026-10-19T17:04
+C0081,Dashboard data load,Scheduled load,system,False,2026-10-14T09:33,2026-10-14T09:38
+C0081,Dashboard data load,Spot-check load,analyst_3,True,2026-10-14T10:50,2026-10-14T11:01
+C0082,Dashboard data load,Scheduled load,system,False,2026-10-15T11:23,2026-10-15T11:28
+C0082,Dashboard data load,Spot-check load,analyst_3,True,2026-10-15T13:05,2026-10-15T13:16
+C0083,Dashboard data load,Scheduled load,system,False,2026-10-12T15:49,2026-10-12T15:54
+C0083,Dashboard data load,Spot-check load,analyst_3,True,2026-10-13T10:05,2026-10-13T10:14
+C0084,Dashboard data load,Scheduled load,system,False,2026-10-14T09:18,2026-10-14T09:23
+C0084,Dashboard data load,Spot-check load,analyst_3,True,2026-10-14T09:47,2026-10-14T09:55
+C0085,Dashboard data load,Scheduled load,system,False,2026-10-15T09:36,2026-10-15T09:41
+C0085,Dashboard data load,Spot-check load,analyst_3,True,2026-10-15T13:52,2026-10-15T14:03
+C0086,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-21T15:20,2026-10-21T16:06
+C0086,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-22T09:00,2026-10-22T10:21
+C0086,Weekly performance report,QA numbers,senior_1,True,2026-10-22T10:36,2026-10-22T11:09
+C0086,Weekly performance report,Write commentary,senior_1,True,2026-10-22T13:02,2026-10-22T13:40
+C0086,Weekly performance report,Manager review,manager_1,True,2026-10-23T14:05,2026-10-23T14:29
+C0086,Weekly performance report,Send to client,analyst_3,True,2026-10-23T15:57,2026-10-23T16:06
+C0087,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-21T13:01,2026-10-21T13:46
+C0087,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-21T14:12,2026-10-21T15:13
+C0087,Weekly performance report,QA numbers,senior_1,True,2026-10-21T16:45,2026-10-21T17:23
+C0087,Weekly performance report,Write commentary,analyst_3,True,2026-10-22T10:13,2026-10-22T10:57
+C0087,Weekly performance report,Manager review,manager_1,True,2026-10-22T14:12,2026-10-22T14:34
+C0087,Weekly performance report,Send to client,analyst_3,True,2026-10-22T14:55,2026-10-22T15:07
+C0088,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-19T12:58,2026-10-19T13:48
+C0088,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-19T14:04,2026-10-19T15:15
+C0088,Weekly performance report,QA numbers,senior_1,True,2026-10-20T10:59,2026-10-20T11:27
+C0088,Weekly performance report,Write commentary,senior_1,True,2026-10-20T11:31,2026-10-20T12:38
+C0088,Weekly performance report,Manager review,manager_1,True,2026-10-21T12:27,2026-10-21T12:39
+C0088,Weekly performance report,Send to client,analyst_3,True,2026-10-21T13:46,2026-10-21T13:54
+C0089,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-19T16:08,2026-10-19T16:26
+C0089,Ad-hoc data request,Query data,analyst_3,True,2026-10-19T17:07,2026-10-19T17:40
+C0089,Ad-hoc data request,Build chart,analyst_2,True,2026-10-20T09:28,2026-10-20T10:16
+C0089,Ad-hoc data request,Senior review,senior_1,True,2026-10-21T09:00,2026-10-21T09:25
+C0089,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-21T09:42,2026-10-21T09:50
+C0090,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-19T11:12,2026-10-19T11:30
+C0090,Ad-hoc data request,Query data,analyst_1,True,2026-10-19T13:45,2026-10-19T14:42
+C0090,Ad-hoc data request,Build chart,analyst_2,True,2026-10-19T14:46,2026-10-19T15:03
+C0090,Ad-hoc data request,Senior review,senior_1,True,2026-10-20T09:06,2026-10-20T09:15
+C0090,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-20T09:17,2026-10-20T09:25
+C0091,Ad-hoc data request,Clarify request,analyst_3,True,2026-10-19T13:21,2026-10-19T13:38
+C0091,Ad-hoc data request,Query data,analyst_3,True,2026-10-19T14:45,2026-10-19T15:29
+C0091,Ad-hoc data request,Build chart,analyst_1,True,2026-10-19T17:09,2026-10-19T17:36
+C0091,Ad-hoc data request,Senior review,senior_1,True,2026-10-21T10:46,2026-10-21T10:58
+C0091,Ad-hoc data request,Deliver answer,analyst_3,True,2026-10-21T11:13,2026-10-21T11:23
+C0092,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-19T13:55,2026-10-19T14:05
+C0092,Ad-hoc data request,Query data,analyst_1,True,2026-10-19T15:42,2026-10-19T16:11
+C0092,Ad-hoc data request,Build chart,analyst_1,True,2026-10-19T16:43,2026-10-19T17:14
+C0092,Ad-hoc data request,Senior review,senior_1,True,2026-10-20T11:44,2026-10-20T11:52
+C0092,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-20T12:00,2026-10-20T12:09
+C0093,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-22T10:08,2026-10-22T10:26
+C0093,Ad-hoc data request,Query data,analyst_1,True,2026-10-22T12:59,2026-10-22T14:27
+C0093,Ad-hoc data request,Build chart,analyst_3,True,2026-10-22T14:39,2026-10-22T15:07
+C0093,Ad-hoc data request,Senior review,senior_1,True,2026-10-23T11:21,2026-10-23T11:39
+C0093,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-23T11:39,2026-10-23T11:48
+C0094,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-21T13:36,2026-10-21T13:55
+C0094,Ad-hoc data request,Query data,analyst_1,True,2026-10-21T14:06,2026-10-21T15:20
+C0094,Ad-hoc data request,Build chart,analyst_2,True,2026-10-21T15:27,2026-10-21T16:04
+C0094,Ad-hoc data request,Senior review,senior_1,True,2026-10-22T14:22,2026-10-22T14:35
+C0094,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-22T14:37,2026-10-22T14:46
+C0095,Dashboard data load,Scheduled load,system,False,2026-10-19T15:30,2026-10-19T15:35
+C0095,Dashboard data load,Spot-check load,analyst_3,True,2026-10-19T17:11,2026-10-19T17:23
+C0096,Dashboard data load,Scheduled load,system,False,2026-10-22T12:34,2026-10-22T12:39
+C0096,Dashboard data load,Spot-check load,analyst_3,True,2026-10-22T13:01,2026-10-22T13:13
+C0097,Dashboard data load,Scheduled load,system,False,2026-10-21T15:16,2026-10-21T15:22
+C0097,Dashboard data load,Spot-check load,analyst_3,True,2026-10-21T17:33,2026-10-21T17:43
+C0098,Dashboard data load,Scheduled load,system,False,2026-10-22T11:38,2026-10-22T11:43
+C0098,Dashboard data load,Spot-check load,analyst_3,True,2026-10-22T16:49,2026-10-22T16:58
+C0099,Dashboard data load,Scheduled load,system,False,2026-10-19T10:19,2026-10-19T10:24
+C0099,Dashboard data load,Spot-check load,analyst_3,True,2026-10-19T14:56,2026-10-19T15:07
+C0100,Weekly performance report,Export data from platforms,analyst_1,True,2026-10-29T14:51,2026-10-29T15:30
+C0100,Weekly performance report,Clean and merge files,analyst_2,True,2026-10-29T15:30,2026-10-29T17:23
+C0100,Weekly performance report,QA numbers,senior_1,True,2026-10-30T13:46,2026-10-30T14:25
+C0100,Weekly performance report,Write commentary,analyst_3,True,2026-10-30T15:18,2026-10-30T16:15
+C0100,Weekly performance report,Manager review,manager_1,True,2026-11-02T10:26,2026-11-02T10:48
+C0100,Weekly performance report,Send to client,analyst_3,True,2026-11-02T11:14,2026-11-02T11:23
+C0101,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-28T12:29,2026-10-28T13:12
+C0101,Weekly performance report,Clean and merge files,analyst_1,True,2026-10-28T13:32,2026-10-28T14:39
+C0101,Weekly performance report,QA numbers,senior_1,True,2026-10-29T12:29,2026-10-29T13:07
+C0101,Weekly performance report,Write commentary,senior_1,True,2026-10-29T14:48,2026-10-29T15:39
+C0101,Weekly performance report,Manager review,manager_1,True,2026-10-30T11:23,2026-10-30T11:53
+C0101,Weekly performance report,Send to client,analyst_3,True,2026-10-30T11:59,2026-10-30T12:10
+C0102,Weekly performance report,Export data from platforms,analyst_2,True,2026-10-30T16:13,2026-10-30T17:05
+C0102,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-02T09:00,2026-11-02T10:36
+C0102,Weekly performance report,QA numbers,senior_1,True,2026-11-02T11:18,2026-11-02T11:53
+C0102,Weekly performance report,Write commentary,analyst_3,True,2026-11-02T14:05,2026-11-02T14:31
+C0102,Weekly performance report,Manager review,manager_1,True,2026-11-03T10:50,2026-11-03T11:05
+C0102,Weekly performance report,Send to client,analyst_3,True,2026-11-03T13:57,2026-11-03T14:05
+C0103,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-02T10:47,2026-11-02T11:06
+C0103,Ad-hoc data request,Query data,analyst_2,True,2026-11-02T13:20,2026-11-02T14:04
+C0103,Ad-hoc data request,Build chart,analyst_3,True,2026-11-02T14:36,2026-11-02T15:06
+C0103,Ad-hoc data request,Senior review,senior_1,True,2026-11-03T09:20,2026-11-03T09:34
+C0103,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-03T10:39,2026-11-03T10:46
+C0104,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-27T09:31,2026-10-27T09:38
+C0104,Ad-hoc data request,Query data,analyst_1,True,2026-10-27T09:58,2026-10-27T10:43
+C0104,Ad-hoc data request,Build chart,analyst_1,True,2026-10-27T10:45,2026-10-27T11:16
+C0104,Ad-hoc data request,Senior review,senior_1,True,2026-10-27T15:00,2026-10-27T15:26
+C0104,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-27T15:48,2026-10-27T15:56
+C0105,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-02T12:01,2026-11-02T12:12
+C0105,Ad-hoc data request,Query data,analyst_3,True,2026-11-03T09:00,2026-11-03T13:54
+C0105,Ad-hoc data request,Build chart,analyst_1,True,2026-11-03T13:57,2026-11-03T14:36
+C0105,Ad-hoc data request,Senior review,senior_1,True,2026-11-04T14:05,2026-11-04T14:12
+C0105,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-04T15:33,2026-11-04T15:40
+C0106,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-26T11:00,2026-10-26T11:16
+C0106,Ad-hoc data request,Query data,analyst_3,True,2026-10-26T13:01,2026-10-26T13:57
+C0106,Ad-hoc data request,Build chart,analyst_2,True,2026-10-26T14:47,2026-10-26T15:26
+C0106,Ad-hoc data request,Senior review,senior_1,True,2026-10-26T17:10,2026-10-26T17:17
+C0106,Ad-hoc data request,Deliver answer,analyst_2,True,2026-10-26T17:26,2026-10-26T17:36
+C0107,Ad-hoc data request,Clarify request,analyst_1,True,2026-10-30T16:03,2026-10-30T16:18
+C0107,Ad-hoc data request,Query data,analyst_2,True,2026-10-30T16:44,2026-10-30T17:34
+C0107,Ad-hoc data request,Build chart,analyst_3,True,2026-11-02T09:00,2026-11-02T09:37
+C0107,Ad-hoc data request,Senior review,senior_1,True,2026-11-02T14:48,2026-11-02T14:59
+C0107,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-02T15:20,2026-11-02T15:31
+C0108,Ad-hoc data request,Clarify request,analyst_2,True,2026-10-27T13:53,2026-10-27T14:17
+C0108,Ad-hoc data request,Query data,analyst_1,True,2026-10-27T14:39,2026-10-27T15:25
+C0108,Ad-hoc data request,Build chart,analyst_3,True,2026-10-28T09:00,2026-10-28T09:26
+C0108,Ad-hoc data request,Senior review,senior_1,True,2026-10-29T11:06,2026-10-29T11:14
+C0108,Ad-hoc data request,Deliver answer,analyst_1,True,2026-10-29T12:25,2026-10-29T12:39
+C0109,Dashboard data load,Scheduled load,system,False,2026-10-26T09:26,2026-10-26T09:31
+C0109,Dashboard data load,Spot-check load,analyst_3,True,2026-10-26T10:37,2026-10-26T10:45
+C0110,Dashboard data load,Scheduled load,system,False,2026-10-28T11:55,2026-10-28T12:00
+C0110,Dashboard data load,Spot-check load,analyst_3,True,2026-10-28T17:49,2026-10-28T17:58
+C0111,Dashboard data load,Scheduled load,system,False,2026-10-29T12:08,2026-10-29T12:13
+C0111,Dashboard data load,Spot-check load,analyst_3,True,2026-10-29T12:32,2026-10-29T12:44
+C0112,Dashboard data load,Scheduled load,system,False,2026-10-28T11:44,2026-10-28T11:49
+C0112,Dashboard data load,Spot-check load,analyst_3,True,2026-10-28T14:41,2026-10-28T14:52
+C0113,Dashboard data load,Scheduled load,system,False,2026-10-27T09:08,2026-10-27T09:13
+C0113,Dashboard data load,Spot-check load,analyst_3,True,2026-10-27T09:33,2026-10-27T09:42
+C0114,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-06T13:20,2026-11-06T14:04
+C0114,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-06T14:48,2026-11-06T16:15
+C0114,Weekly performance report,QA numbers,senior_1,True,2026-11-06T16:31,2026-11-06T17:00
+C0114,Weekly performance report,Write commentary,senior_1,True,2026-11-06T17:03,2026-11-06T17:07
+C0114,Weekly performance report,Manager review,manager_1,True,2026-11-09T13:08,2026-11-09T13:24
+C0114,Weekly performance report,Send to client,analyst_3,True,2026-11-09T15:17,2026-11-09T15:27
+C0115,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-06T15:42,2026-11-06T16:18
+C0115,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-09T09:00,2026-11-09T10:32
+C0115,Weekly performance report,QA numbers,senior_1,True,2026-11-09T12:08,2026-11-09T12:56
+C0115,Weekly performance report,Write commentary,analyst_3,True,2026-11-09T15:50,2026-11-09T17:30
+C0115,Weekly performance report,Manager review,manager_1,True,2026-11-10T09:52,2026-11-10T10:20
+C0115,Weekly performance report,Send to client,analyst_3,True,2026-11-10T11:20,2026-11-10T11:33
+C0116,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-05T12:43,2026-11-05T13:29
+C0116,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-05T13:31,2026-11-05T14:49
+C0116,Weekly performance report,QA numbers,senior_1,True,2026-11-06T11:58,2026-11-06T12:51
+C0116,Weekly performance report,Write commentary,analyst_3,True,2026-11-06T12:57,2026-11-06T13:32
+C0116,Weekly performance report,Manager review,manager_1,True,2026-11-09T17:20,2026-11-09T17:39
+C0116,Weekly performance report,Send to client,analyst_3,True,2026-11-10T11:34,2026-11-10T11:44
+C0117,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-06T14:32,2026-11-06T14:44
+C0117,Ad-hoc data request,Query data,analyst_3,True,2026-11-09T09:00,2026-11-09T10:53
+C0117,Ad-hoc data request,Build chart,analyst_1,True,2026-11-09T11:03,2026-11-09T11:14
+C0117,Ad-hoc data request,Senior review,senior_1,True,2026-11-10T14:02,2026-11-10T14:14
+C0117,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-10T15:48,2026-11-10T15:59
+C0118,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-09T13:00,2026-11-09T13:29
+C0118,Ad-hoc data request,Query data,analyst_3,True,2026-11-09T14:54,2026-11-09T16:07
+C0118,Ad-hoc data request,Build chart,analyst_1,True,2026-11-09T16:36,2026-11-09T17:35
+C0118,Ad-hoc data request,Senior review,senior_1,True,2026-11-10T14:29,2026-11-10T14:43
+C0118,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-10T14:44,2026-11-10T14:57
+C0119,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-03T17:27,2026-11-03T17:38
+C0119,Ad-hoc data request,Query data,analyst_3,True,2026-11-04T09:12,2026-11-04T09:55
+C0119,Ad-hoc data request,Build chart,analyst_2,True,2026-11-04T10:04,2026-11-04T10:38
+C0119,Ad-hoc data request,Senior review,senior_1,True,2026-11-06T10:58,2026-11-06T11:18
+C0119,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-06T12:57,2026-11-06T13:08
+C0120,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-05T09:49,2026-11-05T10:10
+C0120,Ad-hoc data request,Query data,analyst_2,True,2026-11-05T11:17,2026-11-05T12:01
+C0120,Ad-hoc data request,Build chart,analyst_3,True,2026-11-05T12:03,2026-11-05T12:22
+C0120,Ad-hoc data request,Senior review,senior_1,True,2026-11-06T17:08,2026-11-06T17:31
+C0120,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-06T17:46,2026-11-06T17:54
+C0121,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-02T14:21,2026-11-02T14:57
+C0121,Ad-hoc data request,Query data,analyst_2,True,2026-11-03T09:00,2026-11-03T10:47
+C0121,Ad-hoc data request,Build chart,analyst_1,True,2026-11-03T11:14,2026-11-03T11:41
+C0121,Ad-hoc data request,Senior review,senior_1,True,2026-11-03T13:09,2026-11-03T13:26
+C0121,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-03T13:32,2026-11-03T13:47
+C0122,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-02T15:11,2026-11-02T15:29
+C0122,Ad-hoc data request,Query data,analyst_2,True,2026-11-03T09:00,2026-11-03T09:51
+C0122,Ad-hoc data request,Build chart,analyst_3,True,2026-11-03T10:12,2026-11-03T10:47
+C0122,Ad-hoc data request,Senior review,senior_1,True,2026-11-03T12:42,2026-11-03T13:03
+C0122,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-03T13:40,2026-11-03T13:50
+C0123,Dashboard data load,Scheduled load,system,False,2026-11-06T09:54,2026-11-06T09:59
+C0123,Dashboard data load,Spot-check load,analyst_3,True,2026-11-09T09:37,2026-11-09T09:47
+C0124,Dashboard data load,Scheduled load,system,False,2026-11-03T15:09,2026-11-03T15:14
+C0124,Dashboard data load,Spot-check load,analyst_3,True,2026-11-04T10:18,2026-11-04T10:27
+C0125,Dashboard data load,Scheduled load,system,False,2026-11-04T14:39,2026-11-04T14:44
+C0125,Dashboard data load,Spot-check load,analyst_3,True,2026-11-04T15:12,2026-11-04T15:22
+C0126,Dashboard data load,Scheduled load,system,False,2026-11-06T12:52,2026-11-06T12:57
+C0126,Dashboard data load,Spot-check load,analyst_3,True,2026-11-06T17:17,2026-11-06T17:26
+C0127,Dashboard data load,Scheduled load,system,False,2026-11-06T14:06,2026-11-06T14:11
+C0127,Dashboard data load,Spot-check load,analyst_3,True,2026-11-06T14:39,2026-11-06T14:48
+C0128,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-11T15:02,2026-11-11T15:41
+C0128,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-11T15:50,2026-11-11T17:22
+C0128,Weekly performance report,QA numbers,senior_1,True,2026-11-12T10:30,2026-11-12T11:06
+C0128,Weekly performance report,Write commentary,analyst_3,True,2026-11-12T14:33,2026-11-12T16:04
+C0128,Weekly performance report,Manager review,manager_1,True,2026-11-16T09:03,2026-11-16T09:23
+C0128,Weekly performance report,Send to client,analyst_3,True,2026-11-16T10:10,2026-11-16T10:21
+C0129,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-11T16:17,2026-11-11T17:02
+C0129,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-12T09:18,2026-11-12T11:01
+C0129,Weekly performance report,QA numbers,senior_1,True,2026-11-12T13:04,2026-11-12T13:54
+C0129,Weekly performance report,Write commentary,analyst_3,True,2026-11-12T14:07,2026-11-12T14:24
+C0129,Weekly performance report,Manager review,manager_1,True,2026-11-13T12:08,2026-11-13T12:38
+C0129,Weekly performance report,Send to client,analyst_3,True,2026-11-13T12:43,2026-11-13T12:51
+C0130,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-10T13:27,2026-11-10T14:06
+C0130,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-10T14:29,2026-11-10T15:54
+C0130,Weekly performance report,QA numbers,senior_1,True,2026-11-11T12:49,2026-11-11T13:48
+C0130,Weekly performance report,Write commentary,analyst_3,True,2026-11-11T14:11,2026-11-11T17:13
+C0130,Weekly performance report,Manager review,manager_1,True,2026-11-11T17:23,2026-11-11T17:32
+C0130,Weekly performance report,Send to client,analyst_3,True,2026-11-12T10:30,2026-11-12T10:37
+C0131,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-10T16:39,2026-11-10T17:04
+C0131,Ad-hoc data request,Query data,analyst_3,True,2026-11-11T14:35,2026-11-11T15:15
+C0131,Ad-hoc data request,Build chart,analyst_3,True,2026-11-11T15:26,2026-11-11T15:48
+C0131,Ad-hoc data request,Senior review,senior_1,True,2026-11-12T14:43,2026-11-12T14:53
+C0131,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-12T15:00,2026-11-12T15:08
+C0132,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-13T09:25,2026-11-13T10:03
+C0132,Ad-hoc data request,Query data,analyst_2,True,2026-11-13T10:06,2026-11-13T10:44
+C0132,Ad-hoc data request,Build chart,analyst_2,True,2026-11-13T11:11,2026-11-13T11:44
+C0132,Ad-hoc data request,Senior review,senior_1,True,2026-11-13T12:03,2026-11-13T12:10
+C0132,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-13T12:29,2026-11-13T12:37
+C0133,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-10T12:04,2026-11-10T12:34
+C0133,Ad-hoc data request,Query data,analyst_2,True,2026-11-10T12:36,2026-11-10T13:13
+C0133,Ad-hoc data request,Build chart,analyst_3,True,2026-11-10T13:18,2026-11-10T13:50
+C0133,Ad-hoc data request,Senior review,senior_1,True,2026-11-12T11:06,2026-11-12T11:28
+C0133,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-12T12:04,2026-11-12T12:14
+C0134,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-11T14:13,2026-11-11T14:28
+C0134,Ad-hoc data request,Query data,analyst_3,True,2026-11-11T14:58,2026-11-11T15:39
+C0134,Ad-hoc data request,Build chart,analyst_1,True,2026-11-11T16:27,2026-11-11T16:58
+C0134,Ad-hoc data request,Senior review,senior_1,True,2026-11-12T11:10,2026-11-12T11:36
+C0134,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-12T12:12,2026-11-12T12:23
+C0135,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-13T14:29,2026-11-13T14:50
+C0135,Ad-hoc data request,Query data,analyst_2,True,2026-11-13T14:57,2026-11-13T15:55
+C0135,Ad-hoc data request,Build chart,analyst_1,True,2026-11-13T15:56,2026-11-13T16:19
+C0135,Ad-hoc data request,Senior review,senior_1,True,2026-11-16T12:38,2026-11-16T13:06
+C0135,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-16T13:23,2026-11-16T13:34
+C0136,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-13T15:37,2026-11-13T15:49
+C0136,Ad-hoc data request,Query data,analyst_1,True,2026-11-16T09:00,2026-11-16T11:10
+C0136,Ad-hoc data request,Build chart,analyst_1,True,2026-11-16T11:17,2026-11-16T11:49
+C0136,Ad-hoc data request,Senior review,senior_1,True,2026-11-16T13:46,2026-11-16T13:58
+C0136,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-16T15:51,2026-11-16T16:00
+C0137,Monthly survey refresh,Download survey export,analyst_2,True,2026-11-10T09:54,2026-11-10T10:17
+C0137,Monthly survey refresh,Validate and flag errors,analyst_2,True,2026-11-10T11:17,2026-11-10T14:40
+C0137,Monthly survey refresh,Draft insights,senior_1,True,2026-11-12T11:00,2026-11-12T12:53
+C0137,Monthly survey refresh,Build deck charts,designer_1,True,2026-11-13T09:00,2026-11-13T11:44
+C0137,Monthly survey refresh,Manager review,manager_1,True,2026-11-13T15:51,2026-11-13T16:23
+C0138,Dashboard data load,Scheduled load,system,False,2026-11-12T11:28,2026-11-12T11:33
+C0138,Dashboard data load,Spot-check load,analyst_3,True,2026-11-12T17:01,2026-11-12T17:10
+C0139,Dashboard data load,Scheduled load,system,False,2026-11-13T11:09,2026-11-13T11:14
+C0139,Dashboard data load,Spot-check load,analyst_3,True,2026-11-13T12:13,2026-11-13T12:23
+C0140,Dashboard data load,Scheduled load,system,False,2026-11-12T14:36,2026-11-12T14:41
+C0140,Dashboard data load,Spot-check load,analyst_3,True,2026-11-12T15:52,2026-11-12T16:02
+C0141,Dashboard data load,Scheduled load,system,False,2026-11-10T10:37,2026-11-10T10:42
+C0141,Dashboard data load,Spot-check load,analyst_3,True,2026-11-10T12:37,2026-11-10T12:50
+C0142,Dashboard data load,Scheduled load,system,False,2026-11-11T09:34,2026-11-11T09:39
+C0142,Dashboard data load,Spot-check load,analyst_3,True,2026-11-11T14:10,2026-11-11T14:18
+C0143,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-16T12:03,2026-11-16T12:58
+C0143,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-16T13:25,2026-11-16T14:47
+C0143,Weekly performance report,QA numbers,senior_1,True,2026-11-16T15:30,2026-11-16T15:55
+C0143,Weekly performance report,Write commentary,senior_1,True,2026-11-16T16:03,2026-11-16T16:42
+C0143,Weekly performance report,Manager review,manager_1,True,2026-11-17T11:38,2026-11-17T11:56
+C0143,Weekly performance report,Send to client,analyst_3,True,2026-11-17T12:09,2026-11-17T12:22
+C0144,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-18T13:57,2026-11-18T14:43
+C0144,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-18T16:00,2026-11-18T17:07
+C0144,Weekly performance report,QA numbers,senior_1,True,2026-11-19T10:08,2026-11-19T10:33
+C0144,Weekly performance report,Write commentary,analyst_3,True,2026-11-19T12:57,2026-11-19T14:25
+C0144,Weekly performance report,Manager review,manager_1,True,2026-11-23T12:27,2026-11-23T12:43
+C0144,Weekly performance report,Send to client,analyst_3,True,2026-11-23T14:04,2026-11-23T14:16
+C0145,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-17T14:11,2026-11-17T14:54
+C0145,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-17T15:39,2026-11-17T17:14
+C0145,Weekly performance report,QA numbers,senior_1,True,2026-11-18T09:38,2026-11-18T10:34
+C0145,Weekly performance report,Write commentary,senior_1,True,2026-11-18T11:45,2026-11-18T12:15
+C0145,Weekly performance report,Manager review,manager_1,True,2026-11-19T09:30,2026-11-19T09:44
+C0145,Weekly performance report,Send to client,analyst_3,True,2026-11-19T11:03,2026-11-19T11:09
+C0146,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-19T16:21,2026-11-19T16:31
+C0146,Ad-hoc data request,Query data,analyst_2,True,2026-11-20T09:00,2026-11-20T09:50
+C0146,Ad-hoc data request,Build chart,analyst_3,True,2026-11-20T10:02,2026-11-20T10:28
+C0146,Ad-hoc data request,Senior review,senior_1,True,2026-11-23T12:06,2026-11-23T12:21
+C0146,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-23T12:25,2026-11-23T12:36
+C0147,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-19T12:54,2026-11-19T13:01
+C0147,Ad-hoc data request,Query data,analyst_2,True,2026-11-20T09:11,2026-11-20T09:38
+C0147,Ad-hoc data request,Build chart,analyst_2,True,2026-11-20T10:13,2026-11-20T10:47
+C0147,Ad-hoc data request,Senior review,senior_1,True,2026-11-24T12:35,2026-11-24T12:49
+C0147,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-24T13:46,2026-11-24T13:54
+C0148,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-23T11:10,2026-11-23T11:24
+C0148,Ad-hoc data request,Query data,analyst_3,True,2026-11-23T12:59,2026-11-23T13:44
+C0148,Ad-hoc data request,Build chart,analyst_2,True,2026-11-23T14:10,2026-11-23T15:05
+C0148,Ad-hoc data request,Senior review,senior_1,True,2026-11-23T17:27,2026-11-23T17:50
+C0148,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-24T09:00,2026-11-24T09:09
+C0149,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-20T13:50,2026-11-20T14:01
+C0149,Ad-hoc data request,Query data,analyst_2,True,2026-11-20T15:25,2026-11-20T16:40
+C0149,Ad-hoc data request,Build chart,analyst_3,True,2026-11-20T17:08,2026-11-20T17:35
+C0149,Ad-hoc data request,Senior review,senior_1,True,2026-11-23T13:13,2026-11-23T13:25
+C0149,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-23T13:28,2026-11-23T13:34
+C0150,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-17T14:57,2026-11-17T15:12
+C0150,Ad-hoc data request,Query data,analyst_2,True,2026-11-17T16:35,2026-11-17T17:54
+C0150,Ad-hoc data request,Build chart,analyst_3,True,2026-11-18T09:05,2026-11-18T09:18
+C0150,Ad-hoc data request,Senior review,senior_1,True,2026-11-18T09:23,2026-11-18T09:46
+C0150,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-18T09:52,2026-11-18T10:04
+C0151,Ad-hoc data request,Clarify request,analyst_1,True,2026-11-17T13:36,2026-11-17T13:55
+C0151,Ad-hoc data request,Query data,analyst_1,True,2026-11-17T14:32,2026-11-17T15:40
+C0151,Ad-hoc data request,Build chart,analyst_2,True,2026-11-17T16:32,2026-11-17T17:10
+C0151,Ad-hoc data request,Senior review,senior_1,True,2026-11-18T10:41,2026-11-18T11:01
+C0151,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-18T11:17,2026-11-18T11:25
+C0152,Dashboard data load,Scheduled load,system,False,2026-11-16T15:58,2026-11-16T16:03
+C0152,Dashboard data load,Spot-check load,analyst_3,True,2026-11-16T16:37,2026-11-16T16:47
+C0153,Dashboard data load,Scheduled load,system,False,2026-11-20T15:20,2026-11-20T15:25
+C0153,Dashboard data load,Spot-check load,analyst_3,True,2026-11-23T10:28,2026-11-23T10:39
+C0154,Dashboard data load,Scheduled load,system,False,2026-11-16T13:20,2026-11-16T13:25
+C0154,Dashboard data load,Spot-check load,analyst_3,True,2026-11-16T14:47,2026-11-16T14:57
+C0155,Dashboard data load,Scheduled load,system,False,2026-11-16T10:30,2026-11-16T10:35
+C0155,Dashboard data load,Spot-check load,analyst_3,True,2026-11-16T10:51,2026-11-16T11:02
+C0156,Dashboard data load,Scheduled load,system,False,2026-11-19T11:01,2026-11-19T11:06
+C0156,Dashboard data load,Spot-check load,analyst_3,True,2026-11-19T14:08,2026-11-19T14:17
+C0157,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-25T16:58,2026-11-25T17:39
+C0157,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-26T09:00,2026-11-26T10:24
+C0157,Weekly performance report,QA numbers,senior_1,True,2026-11-27T16:39,2026-11-27T17:12
+C0157,Weekly performance report,Write commentary,analyst_3,True,2026-11-30T10:37,2026-11-30T11:43
+C0157,Weekly performance report,Manager review,manager_1,True,2026-11-30T13:46,2026-11-30T14:13
+C0157,Weekly performance report,Send to client,analyst_3,True,2026-11-30T17:04,2026-11-30T17:15
+C0158,Weekly performance report,Export data from platforms,analyst_1,True,2026-11-23T11:48,2026-11-23T12:36
+C0158,Weekly performance report,Clean and merge files,analyst_1,True,2026-11-23T12:36,2026-11-23T14:03
+C0158,Weekly performance report,QA numbers,senior_1,True,2026-11-23T15:43,2026-11-23T16:20
+C0158,Weekly performance report,Write commentary,senior_1,True,2026-11-23T16:24,2026-11-23T17:04
+C0158,Weekly performance report,Manager review,manager_1,True,2026-11-24T11:38,2026-11-24T11:58
+C0158,Weekly performance report,Send to client,analyst_3,True,2026-11-24T12:10,2026-11-24T12:21
+C0159,Weekly performance report,Export data from platforms,analyst_2,True,2026-11-26T14:25,2026-11-26T15:16
+C0159,Weekly performance report,Clean and merge files,analyst_2,True,2026-11-26T15:20,2026-11-26T16:44
+C0159,Weekly performance report,QA numbers,senior_1,True,2026-11-30T09:00,2026-11-30T09:52
+C0159,Weekly performance report,Write commentary,analyst_3,True,2026-11-30T10:04,2026-11-30T10:35
+C0159,Weekly performance report,Manager review,manager_1,True,2026-11-30T12:04,2026-11-30T12:25
+C0159,Weekly performance report,Send to client,analyst_3,True,2026-11-30T12:31,2026-11-30T12:40
+C0160,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-23T11:00,2026-11-23T11:07
+C0160,Ad-hoc data request,Query data,analyst_3,True,2026-11-23T13:15,2026-11-23T13:52
+C0160,Ad-hoc data request,Build chart,analyst_3,True,2026-11-23T13:59,2026-11-23T14:26
+C0160,Ad-hoc data request,Senior review,senior_1,True,2026-11-24T09:50,2026-11-24T10:05
+C0160,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-24T10:05,2026-11-24T10:14
+C0161,Ad-hoc data request,Clarify request,analyst_3,True,2026-11-26T14:09,2026-11-26T14:44
+C0161,Ad-hoc data request,Query data,analyst_1,True,2026-11-26T15:05,2026-11-26T15:42
+C0161,Ad-hoc data request,Build chart,analyst_3,True,2026-11-26T16:55,2026-11-26T17:15
+C0161,Ad-hoc data request,Senior review,senior_1,True,2026-11-27T13:39,2026-11-27T14:00
+C0161,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-27T15:47,2026-11-27T15:58
+C0162,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-26T15:08,2026-11-26T15:13
+C0162,Ad-hoc data request,Query data,analyst_2,True,2026-11-26T15:15,2026-11-26T15:57
+C0162,Ad-hoc data request,Build chart,analyst_1,True,2026-11-26T16:44,2026-11-26T17:15
+C0162,Ad-hoc data request,Senior review,senior_1,True,2026-11-27T09:01,2026-11-27T09:08
+C0162,Ad-hoc data request,Deliver answer,analyst_1,True,2026-11-27T09:15,2026-11-27T09:24
+C0163,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-25T11:10,2026-11-25T11:23
+C0163,Ad-hoc data request,Query data,analyst_2,True,2026-11-25T15:27,2026-11-25T15:59
+C0163,Ad-hoc data request,Build chart,analyst_2,True,2026-11-26T09:00,2026-11-26T09:35
+C0163,Ad-hoc data request,Senior review,senior_1,True,2026-11-27T16:59,2026-11-27T17:06
+C0163,Ad-hoc data request,Deliver answer,analyst_2,True,2026-11-27T17:12,2026-11-27T17:22
+C0164,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-26T09:00,2026-11-26T09:49
+C0164,Ad-hoc data request,Query data,analyst_2,True,2026-11-26T09:56,2026-11-26T10:21
+C0164,Ad-hoc data request,Build chart,analyst_2,True,2026-11-26T10:38,2026-11-26T11:06
+C0164,Ad-hoc data request,Senior review,senior_1,True,2026-11-26T14:49,2026-11-26T15:04
+C0164,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-26T15:18,2026-11-26T15:28
+C0165,Ad-hoc data request,Clarify request,analyst_2,True,2026-11-26T17:12,2026-11-26T17:26
+C0165,Ad-hoc data request,Query data,analyst_2,True,2026-11-27T10:34,2026-11-27T11:11
+C0165,Ad-hoc data request,Build chart,analyst_2,True,2026-11-27T11:38,2026-11-27T11:58
+C0165,Ad-hoc data request,Senior review,senior_1,True,2026-11-30T13:44,2026-11-30T13:59
+C0165,Ad-hoc data request,Deliver answer,analyst_3,True,2026-11-30T14:14,2026-11-30T14:23
+C0166,Dashboard data load,Scheduled load,system,False,2026-11-25T12:56,2026-11-25T13:01
+C0166,Dashboard data load,Spot-check load,analyst_3,True,2026-11-25T16:35,2026-11-25T16:47
+C0167,Dashboard data load,Scheduled load,system,False,2026-11-27T13:03,2026-11-27T13:08
+C0167,Dashboard data load,Spot-check load,analyst_3,True,2026-11-27T13:26,2026-11-27T13:37
+C0168,Dashboard data load,Scheduled load,system,False,2026-11-26T09:03,2026-11-26T09:07
+C0168,Dashboard data load,Spot-check load,analyst_3,True,2026-11-26T13:20,2026-11-26T13:31
+C0169,Dashboard data load,Scheduled load,system,False,2026-11-26T15:03,2026-11-26T15:08
+C0169,Dashboard data load,Spot-check load,analyst_3,True,2026-11-26T15:12,2026-11-26T15:22
+C0170,Dashboard data load,Scheduled load,system,False,2026-11-27T12:15,2026-11-27T12:20
+C0170,Dashboard data load,Spot-check load,analyst_3,True,2026-11-27T12:44,2026-11-27T12:53
