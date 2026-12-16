@@ -1,10 +1,9 @@
 """Streamlit dashboard.  streamlit run app.py"""
 from pathlib import Path
 
-import pandas as pd
 import streamlit as st
 
-from analyzer.metrics import automation_candidates, bottlenecks, cycle_times, load, prepare, resource_load
+from analyzer.metrics import automation_candidates, bottlenecks, cycle_times, load, resource_load
 
 st.set_page_config(page_title="Process bottleneck analyzer", layout="wide")
 st.title("Where does the team lose time?")
@@ -26,16 +25,16 @@ c3.metric("Wait hours", f"{df['wait_min'].sum() / 60:,.0f}")
 c4.metric("Flow efficiency", f"{df['work_min'].sum() / (df['work_min'].sum() + df['wait_min'].sum()):.0%}")
 
 st.subheader("Cycle time by process")
-st.dataframe(ct, use_container_width=True)
+st.dataframe(ct, width="stretch")
 st.bar_chart(ct[["work_h", "wait_h"]], horizontal=True)
 
 left, right = st.columns(2)
 with left:
     st.subheader("Bottlenecks: waiting in front of an activity")
-    st.dataframe(bn.reset_index(), use_container_width=True, hide_index=True)
+    st.dataframe(bn.reset_index(), width="stretch", hide_index=True)
 with right:
     st.subheader("What to automate first")
-    st.dataframe(ac.reset_index(), use_container_width=True, hide_index=True)
+    st.dataframe(ac.reset_index(), width="stretch", hide_index=True)
 
 st.subheader("Load per person")
 st.bar_chart(resource_load(df))
