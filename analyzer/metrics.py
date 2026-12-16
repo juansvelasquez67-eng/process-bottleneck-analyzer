@@ -1,6 +1,8 @@
 """Process metrics from an event log: cycle time, work vs wait, bottlenecks, automation ranking.
 
 Expected columns: case_id, process, activity, resource, manual, start, end.
+pm4py/XES names (case:concept:name, concept:name, org:resource, start_timestamp,
+time:timestamp) are mapped automatically; other names can be mapped with ``columns``.
 
 Waiting time and cycle time are measured in business hours (default Mon-Fri
 09:00-18:00) so that nights and weekends do not show up as "queue". Pass
@@ -16,6 +18,9 @@ import pandas as pd
 REQUIRED = ["case_id", "process", "activity", "resource", "manual", "start", "end"]
 _REF_DAY = np.datetime64("1970-01-05", "D")  # a Monday; positions are minutes since this day
 _TRUE = {"true", "1", "yes", "y", "t"}
+# pm4py / XES standard attribute names -> our names
+PM4PY_COLUMNS = {"case:concept:name": "case_id", "concept:name": "activity", "org:resource": "resource",
+                 "start_timestamp": "start", "time:timestamp": "end"}
 
 
 @dataclass(frozen=True)
@@ -55,11 +60,31 @@ class BusinessCalendar:
 DEFAULT_CALENDAR = BusinessCalendar()
 
 
-def load(path, calendar: BusinessCalendar | None = DEFAULT_CALENDAR) -> pd.DataFrame:
-    df = pd.read_csv(path)
+def normalize_columns(df: pd.DataFrame, columns: dict[str, str] | None = None) -> pd.DataFrame:
+    """Rename a log to our column names and fill the optional ones.
+
+    ``columns`` maps your names to ours, e.g. {"Ticket": "case_id"}. pm4py/XES names are
+    detected automatically. Optional columns: ``process`` (defaults to "all"), ``resource``
+    ("unknown"), ``manual`` (True: every activity counts as manual work) and ``start``
+    (single-timestamp logs use ``end`` as start, so work time is 0 and only waits are measured).
+    """
+    rename = {k: v for k, v in PM4PY_COLUMNS.items() if k in df.columns and v not in df.columns}
+    rename.update(columns or {})
+    df = df.rename(columns=rename)
+    if "start" not in df.columns and "end" in df.columns:
+        df["start"] = df["end"]
+    for col, default in (("process", "all"), ("resource", "unknown"), ("manual", True)):
+        if col not in df.columns:
+            df[col] = default
     missing = set(REQUIRED) - set(df.columns)
     if missing:
         raise ValueError(f"event log is missing columns: {sorted(missing)}")
+    return df
+
+
+def load(path, calendar: BusinessCalendar | None = DEFAULT_CALENDAR,
+         columns: dict[str, str] | None = None) -> pd.DataFrame:
+    df = normalize_columns(pd.read_csv(path), columns)
     df["start"], df["end"] = pd.to_datetime(df["start"]), pd.to_datetime(df["end"])
     return prepare(df, calendar)
 

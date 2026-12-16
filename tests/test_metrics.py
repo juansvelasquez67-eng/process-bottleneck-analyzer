@@ -62,7 +62,7 @@ def test_sample_log_loads_and_ranks():
 
 def test_missing_columns_fail_loudly(tmp_path):
     p = tmp_path / "bad.csv"
-    p.write_text("case_id,start\nC1,2026-12-01\n")
+    p.write_text("case_id,start\nC1,2026-12-01\n")  # no activity, no end
     with pytest.raises(ValueError, match="missing columns"):
         load(p)
 
@@ -146,3 +146,23 @@ def test_timezone_aware_timestamps_use_local_business_hours():
             ("C1", "R", "B", "b", True, "2026-12-07 09:00-05:00", "2026-12-07 09:30-05:00")]
     df = make_log(rows)
     assert df.loc[df.activity == "B", "wait_min"].item() == pytest.approx(60)
+
+
+# --- column mapping -------------------------------------------------------------
+
+def test_pm4py_xes_column_names_are_detected(tmp_path):
+    p = tmp_path / "xes.csv"
+    p.write_text("case:concept:name,concept:name,org:resource,start_timestamp,time:timestamp\n"
+                 "C1,Export,a,2026-12-01 09:00,2026-12-01 10:00\n"
+                 "C1,Review,b,2026-12-01 12:00,2026-12-01 12:30\n")
+    df = load(p)
+    assert df.loc[df.activity == "Review", "wait_min"].item() == 120
+    assert set(df["process"]) == {"all"} and df["manual"].all()
+
+
+def test_custom_column_mapping_and_single_timestamp(tmp_path):
+    p = tmp_path / "tickets.csv"
+    p.write_text("Ticket,Step,Done at\nT1,Open,2026-12-01 09:00\nT1,Close,2026-12-01 11:00\n")
+    df = load(p, columns={"Ticket": "case_id", "Step": "activity", "Done at": "end"})
+    assert df["work_min"].sum() == 0
+    assert df.loc[df.activity == "Close", "wait_min"].item() == 120
