@@ -77,3 +77,5 @@ The live demo above runs on Streamlit Community Cloud. To deploy a fork:
 ## About
 
 Built by Juan Sebastián Velásquez. It is a public, generic version of an idea I use at work: measure how long each step of a team's processes takes, then propose automations and agents where the data says they pay off. MIT license.
+
+Built with Claude Code as a pair programmer: I set the requirements, business rules and acceptance tests, and reviewed every change.
